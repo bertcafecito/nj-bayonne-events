@@ -12,8 +12,8 @@ source. The MVP has no frontend, API server, or database.
 2. The parser uses `icalendar` and `recurring-ical-events` to decode the calendar
    and expand occurrences without network access. It reports malformed
    records with source context and propagates calendar-level failures. It
-   applies recurrence exceptions and cancellations before the pipeline
-   validates event fields.
+   resolves recurrence exceptions and cancellations and returns validated
+   events for the pipeline.
 3. Pipelines normalize and validate records against the
    [event contract](data-contract.md), deduplicate by event ID, apply the date
    window, and omit canceled events from public output.
@@ -34,6 +34,29 @@ Use the shared Pydantic `Event` model for standardized records and
 Source parsers resolve local times and supply the original recurrence
 identity to the shared ID helper. The model validates the resulting JSON
 shape and event boundaries.
+
+## iCalendar parser
+
+Call `bayonne_events.parsers.ical.parse_icalendar` with the calendar bytes,
+`source`, `source_name`, `source_url`, and two Python `date` values for
+`window_start` and `window_end`. Both boundaries are local midnight in
+`America/New_York`. The start is inclusive and the end is exclusive. Events
+with nonzero duration can overlap the start boundary. The caller chooses the
+window, and the parser returns a list of validated `Event` objects.
+
+The parser groups VEVENT records by UID and delegates recurrence expansion to
+`recurring-ical-events`. It retains original occurrence identities on moved
+events, excludes cancellations, and carries source TZID labels into the output.
+Free-form locations are preserved in `location.raw`. When there are duplicate
+master records for a UID, the highest `SEQUENCE` wins, with feed order breaking
+ties.
+
+Malformed records are logged with the source identifier. A malformed
+component can invalidate its UID group because it may override or suppress an
+occurrence. Unrelated groups still parse. An unreadable calendar or a
+calendar with VEVENTs but no usable group raises `CalendarParseError`.
+A calendar with no VEVENTs, only cancellations, or only valid events
+outside the window can return an empty list.
 
 ## Scrapy settings
 

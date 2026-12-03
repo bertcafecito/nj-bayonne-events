@@ -94,9 +94,12 @@ container. Check that the generated file appears in the host checkout, rebuild
 the container, then confirm the file is still present and remove it.
 
 Run `scrapy list` from the repository root. It should exit successfully with
-no output until a spider is registered. Pytest checks project discovery
-and the event contract without making network requests. Run
-`pytest tests/test_event.py` for the model and schema tests.
+no output until a spider is registered. Pytest checks project discovery,
+the event contract, and the iCalendar parser without making network requests.
+Run `pytest tests/test_event.py` for model and schema tests or
+`pytest tests/test_ical.py` for the offline calendar fixtures. See the
+[parser documentation](docs/architecture.md#icalendar-parser) for the
+Python entry point and window arguments.
 
 ## Debugging and testing
 

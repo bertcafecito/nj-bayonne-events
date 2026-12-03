@@ -56,10 +56,14 @@ checks passed.
 
 ## Phase 4: Reusable iCalendar Parser
 
-- [ ] Implement network-free iCalendar parsing.
-- [ ] Support recurrence, exceptions, exclusions, cancellations, all-day events,
+- [x] Implement network-free iCalendar parsing.
+- [x] Support recurrence, exceptions, exclusions, cancellations, all-day events,
       time zones, DST transitions, and missing or malformed fields.
-- [ ] Add offline fixture-based parser tests.
+- [x] Add offline fixture-based parser tests.
+
+The Dev Container suite and both Ruff checks passed. The parser accepts
+explicit local date bounds and distinguishes a valid empty result from an
+unusable calendar. See [parser usage and failure handling](architecture.md#icalendar-parser).
 
 ## Phase 5: Bayonne Public Library Spider
 

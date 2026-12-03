@@ -10,19 +10,19 @@
 | Subscription URL | [LibCal calendar feed](https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197) |
 | Implementation | Phase 5 |
 
-The mapping below is based on the iCalendar format and the
-[event contract](data-contract.md). Phase 5 will inspect the live subscription
+The [shared iCalendar parser](architecture.md#icalendar-parser) implements
+the format-level mapping below. Phase 5 will inspect the live subscription
 with Scrapy, confirm which properties and timezone forms the feed supplies,
 and update the mapping before implementing the spider.
 
-| iCalendar property | Planned mapping |
+| iCalendar property | Parser mapping |
 | --- | --- |
 | `UID` | `source_id` and input to deterministic event identity |
 | `SUMMARY` | `title` |
 | `DESCRIPTION` | `description` |
 | `DTSTART` | `start_datetime`, with the value type and zone determining `all_day` and `timezone` |
 | `DTEND` or `DURATION` | Exclusive `end_datetime` |
-| `LOCATION` | `location.raw` and structured fields when the text supports them |
+| `LOCATION` | `location.raw` and structured fields remain null for free-form text |
 | `CATEGORIES` | All source category labels in `categories` |
 | `URL` | `url` |
 | `STATUS` | `status`, normalized to lowercase |
