@@ -93,12 +93,12 @@ both output arrays and recorded the successful run in metadata. The
 - [x] Add pull-request linting, formatting, and tests.
 - [x] Add guarded daily and manual collection workflows.
 - [x] Prevent overlapping runs and preserve successful output.
-- [ ] Verify pull-request checks and a manual default-branch run on GitHub.
+- [x] Verify pull-request checks and a manual default-branch run on GitHub.
 
 Both workflow definitions passed Actionlint. In the Dev Container, both Ruff
 checks and all 53 offline tests passed. A live collection into an isolated
 directory produced 119 events and passed the workflow's JSON validator.
-GitHub-hosted execution is pending after the workflows reach the repository.
+The project maintainer confirmed that both GitHub-hosted workflows passed.
 [Artifact retention](../README.md#github-actions) defaults to off.
 
 ## Phase 8: MVP Engineering Review
@@ -120,7 +120,6 @@ replacement is atomic per file. Use one collector per output directory,
 and account for possible mixed generations when reading across files
 during publication. See the [operational assumptions](architecture.md#operational-assumptions).
 
-GitHub-hosted workflow verification remains open under Phase 7. The
-remote-access check from the container failed with SSH
+The separate Git remote-access check from the container failed with SSH
 `Permission denied (publickey)`. Fresh rebuild and mount-persistence
 verification were outside this review of the running container.
