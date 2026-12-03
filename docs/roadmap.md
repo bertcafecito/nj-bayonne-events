@@ -123,20 +123,3 @@ during publication. See the [operational assumptions](architecture.md#operationa
 The separate Git remote-access check from the container failed with SSH
 `Permission denied (publickey)`. Fresh rebuild and mount-persistence
 verification were outside this review of the running container.
-
-## Phase 9: Bayonne Board of Education iCalendar Source
-
-- [ ] Inspect the [district calendar feed](sources.md#bayonne-board-of-education)
-      and its robots.txt directives. Document the observed field mappings,
-      time zones, all-day dates, and any feed-specific behavior.
-- [ ] Add the `bayonne_board_of_education` Scrapy spider using the shared
-      iCalendar parser and existing event contract.
-- [ ] Integrate the source with local collection and the existing GitHub Actions
-      workflow. Write `data/events/bayonne_board_of_education.json`, include
-      validated events in `data/events/all.json`, and record source status in
-      `data/metadata.json`. Verify that a failed source leaves previous event
-      snapshots intact and makes the collection command exit nonzero.
-- [ ] Add offline ICS fixtures and tests for feed-specific mappings and
-      multi-source collection, including empty and failed collections.
-- [ ] Run the quality checks and validate a live two-source collection in the
-      Dev Container. Document the crawl and publication commands.
