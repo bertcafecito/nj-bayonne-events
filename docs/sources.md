@@ -43,7 +43,20 @@ Run `scrapy crawl bayonne_public_library` in the Dev Container. See
 [collection commands and window options](../README.md#collect-bayonne-public-library-events)
 for a failure-aware entry point and date overrides.
 
+## Bayonne Board of Education
+
+| Property | Value |
+| --- | --- |
+| Proposed source and spider identifier | `bayonne_board_of_education` |
+| Source name | Bayonne Board of Education |
+| Format | iCalendar (ICS) |
+| Subscription URL | [District calendar feed](https://www.bboed.org/cf_calendar/feed.cfm?type=ical&feedID=E3C0D58EC5E44405AD6A31D2556243CD) |
+| Implementation | [Planned in Phase 9](roadmap.md#phase-9-bayonne-board-of-education-icalendar-source) |
+
+Inspect the live feed to confirm its field mappings and calendar behavior
+before implementing the spider.
+
 ## Candidate sources
 
-Bayonne Board of Education, the City of Bayonne, the Recreation Department,
-Hudson County, and community organizations are candidates for future work.
+The City of Bayonne, the Recreation Department, Hudson County, and
+community organizations are candidates for future work.
