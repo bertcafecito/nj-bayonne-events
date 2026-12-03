@@ -4,8 +4,10 @@
 community events in Bayonne, New Jersey, normalizes them into a shared event
 contract, and publishes deterministic application-independent JSON.
 
-This repository is currently in **Phase 0: Development Environment**. Application
-spiders and event publication are not implemented yet.
+**Phase 1 (Project Planning and Documentation)** defines the MVP architecture,
+event contract, and initial source plan. The repository currently provides
+the development environment and design documentation. Scrapy project
+initialization is scheduled for Phase 2.
 
 ## Prerequisites
 
@@ -25,7 +27,7 @@ Host Python and host package installation are intentionally not required.
 4. On first creation, VS Code builds the container and runs
    `python -m pip install --upgrade pip && python -m pip install -e '.[dev]'`.
 
-The container runs as the non-root `vscode` user. The repository workspaceg
+The container runs as the non-root `vscode` user. The repository workspace
 remains mounted at `/workspaces/nj-bayonne-events` in the standard Dev
 Containers layout.
 
@@ -91,6 +93,19 @@ If the container cannot build or reopen:
 3. Check Docker and Dev Container logs in the VS Code Output panel.
 4. Do not fall back to installing project dependencies on the host.
 
-## Project roadmap
+### Codex in VS Code
 
-See [docs/roadmap.md](docs/roadmap.md) for implementation phases.
+The Dev Container creates a private Codex state directory in the container
+user's home. If an existing container shows “ChatGPT hit a snag” and the
+**Codex** Output channel says `CODEX_HOME` does not exist, run
+`mkdir -p -m 700 /home/vscode/.codex` in the Dev Container terminal, then run
+**Developer: Reload Window**. Open Codex and sign in with ChatGPT when prompted.
+
+## Project documentation
+
+- [Architecture](docs/architecture.md) covers the collection flow, repository
+  layout, and operational assumptions.
+- [Event data contract](docs/data-contract.md) defines the public JSON records.
+- [Event sources](docs/sources.md) describes the planned Bayonne Public Library
+  integration.
+- [Roadmap](docs/roadmap.md) tracks implementation phases.

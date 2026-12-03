@@ -24,10 +24,14 @@ reopening in VS Code.
 
 ## Phase 1: Project Planning and Documentation
 
-- [ ] Add architecture documentation.
-- [ ] Add the authoritative event data contract.
-- [ ] Add source documentation.
-- [ ] Finalize the repository layout and operational assumptions.
+- [x] Add [architecture documentation](architecture.md).
+- [x] Add the authoritative [event data contract](data-contract.md).
+- [x] Add [source documentation](sources.md).
+- [x] Finalize the [repository layout and operational assumptions](architecture.md#operational-assumptions).
+
+Phase 1 establishes the documentation baseline. The machine-readable schema
+is a Phase 3 deliverable. Live feed inspection and confirmation of the
+provisional library mappings are Phase 5 deliverables.
 
 ## Phase 2: Scrapy Project Initialization
 

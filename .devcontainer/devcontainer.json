@@ -5,6 +5,7 @@
     "context": ".."
   },
   "remoteUser": "vscode",
+  "onCreateCommand": "mkdir -p -m 700 /home/vscode/.codex",
   "postCreateCommand": "python -m pip install --upgrade pip && python -m pip install -e '.[dev]'",
   "customizations": {
     "vscode": {
@@ -29,7 +30,8 @@
         "charliermarsh.ruff",
         "tamasfe.even-better-toml",
         "redhat.vscode-yaml",
-        "GitHub.vscode-github-actions"
+        "GitHub.vscode-github-actions",
+        "openai.chatgpt"
       ]
     }
   }

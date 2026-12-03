@@ -1,0 +1,72 @@
+# Architecture
+
+The MVP collects public Bayonne community events in a single Scrapy project and
+exports application-independent JSON. Bayonne Public Library is the first
+source. The MVP has no frontend, API server, or database.
+
+## Collection and publication
+
+1. A Scrapy spider owns requests and source configuration. It honors
+   robots.txt and source access policies, uses finite timeouts and retries, and
+   throttles requests. It passes the response body to a reusable parser.
+2. The parser uses `icalendar` and `recurring-ical-events` to decode the calendar
+   and expand occurrences without network access. It reports malformed
+   records with source context and propagates calendar-level failures. It
+   applies recurrence exceptions and cancellations before the pipeline
+   validates event fields.
+3. Pipelines normalize and validate records against the
+   [event contract](data-contract.md), deduplicate by event ID, apply the date
+   window, and omit canceled events from public output.
+4. The collection service checks explicit source outcomes, coordinates export,
+   and returns nonzero if a requested source fails. Scrapy's process exit
+   status alone is insufficient. An unreadable feed or incomplete crawl is a
+   failure. A successfully parsed calendar with no publishable events can
+   produce an empty array. A calendar whose event records all fail parsing or
+   validation is a source failure.
+5. Exporters build and validate source and consolidated arrays before replacing
+   public event files. The consolidated array uses validated source snapshots.
+   A failed requested collection leaves the previous event files in place.
+
+## Operational assumptions
+
+- Use `America/New_York` to resolve floating times and to define the
+  collection window. The planned default includes today's local date and
+  the following 89 calendar dates. Resolve the start and exclusive end at
+  local midnight once per run and allow the bounds to be configured. Include
+  events that overlap the window. For zero-duration events and events without
+  a known end, include them if the start falls within the window.
+- Write indented UTF-8 JSON. Sort by start instant with event ID as the stable
+  tie-breaker. For sorting and filtering, interpret date-only boundaries at
+  midnight in `America/New_York` for the library feed. Use these boundaries
+  only for sorting and filtering. The JSON retains calendar dates.
+- Stage each file in its destination directory and atomically replace it only
+  after successful staging and validation of the requested batch. Atomic
+  replacement applies to each file. Readers opening several files during a
+  publication can observe different generations.
+- Publish the library snapshot at
+  `data/events/bayonne_public_library.json` and the aggregate at
+  `data/events/all.json`. Keep source status, published event count, last
+  successful collection time, and schema version in `data/metadata.json`.
+  A failed attempt records the failure and retains the prior published count
+  and successful timestamp, if available.
+- Use the VS Code Dev Container for local development. Test with offline ICS
+  fixtures. Later GitHub Actions workflows will run pull-request checks and
+  serialize daily and manual collections with minimal permissions.
+
+## Repository layout
+
+The existing Dev Container, VS Code configuration, and `pyproject.toml` stay
+at their current paths. Add planned paths when their owning phase needs them.
+
+| Path | Responsibility |
+| --- | --- |
+| `scrapy.cfg`, `bayonne_events/settings.py` | Scrapy entry point and collection settings |
+| `bayonne_events/spiders/` | Source requests and extraction |
+| `bayonne_events/parsers/` | Network-free source decoding and recurrence expansion |
+| `bayonne_events/models/`, `schemas/event.schema.json` | Pydantic model and machine-readable event schema |
+| `bayonne_events/pipelines.py` | Normalization, validation, deduplication, and filtering |
+| `bayonne_events/services/`, `bayonne_events/exporters/` | Collection coordination and JSON publication |
+| `tests/`, `tests/fixtures/` | Offline tests and representative source data |
+| `data/events/`, `data/metadata.json` | Generated event snapshots and collection metadata |
+| `.github/workflows/` | CI and scheduled collection |
+| `docs/` | Architecture, contract, source notes, and roadmap |
