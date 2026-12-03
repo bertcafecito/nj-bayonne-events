@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nj-bayonne-events"
+version = "0.1.0"
+description = "Standalone Scrapy event aggregation platform for Bayonne, New Jersey"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "Scrapy>=2.13,<3",
+  "Pydantic>=2.10,<3",
+  "icalendar>=6.1,<7",
+  "recurring-ical-events>=3.4,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "ruff>=0.8,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["bayonne_events"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

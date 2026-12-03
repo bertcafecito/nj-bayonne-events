@@ -1,0 +1,75 @@
+# Roadmap
+
+This roadmap records completed and planned implementation phases. A checkbox
+is checked only after the corresponding work is implemented and validated.
+
+## Phase 0: Development Environment
+
+- [x] Create a VS Code Dev Container based on an official Microsoft Python 3.12 image.
+- [x] Configure a non-root container user and essential development utilities.
+- [x] Define runtime and development dependencies in `pyproject.toml`.
+- [x] Configure editable installation in the Dev Container.
+- [x] Configure repository-level VS Code Python, Pytest, Ruff, and debugging settings.
+- [x] Document container prerequisites and validation commands.
+- [x] Build and start the container with the Dev Containers CLI. Verify non-root
+      execution, workspace write access and persistence, Python, editable
+      installation, Scrapy and Pytest availability, and both Ruff checks.
+- [x] Verify **Dev Containers: Reopen in Container** in the VS Code UI.
+
+The checked CLI validation reflects the previous run. A fresh validation is
+pending because the current Windows session received access-denied errors
+reading Docker configuration and connecting to the Docker engine named pipe.
+Use the [README validation steps](../README.md#validation-commands) after
+reopening in VS Code.
+
+## Phase 1: Project Planning and Documentation
+
+- [ ] Add architecture documentation.
+- [ ] Add the authoritative event data contract.
+- [ ] Add source documentation.
+- [ ] Finalize the repository layout and operational assumptions.
+
+## Phase 2: Scrapy Project Initialization
+
+- [ ] Initialize the Scrapy project structure.
+- [ ] Configure Scrapy settings and logging.
+- [ ] Add a deterministic offline test baseline.
+- [ ] Validate `scrapy list`.
+
+## Phase 3: Standardized Event Model
+
+- [ ] Implement the Pydantic event contract.
+- [ ] Add machine-readable JSON schema.
+- [ ] Add model validation tests.
+
+## Phase 4: Reusable iCalendar Parser
+
+- [ ] Implement network-free iCalendar parsing.
+- [ ] Support recurrence, exceptions, exclusions, cancellations, all-day events,
+      time zones, DST transitions, and missing or malformed fields.
+- [ ] Add offline fixture-based parser tests.
+
+## Phase 5: Bayonne Public Library Spider
+
+- [ ] Inspect the live iCalendar feed and document mappings.
+- [ ] Implement the `bayonne_public_library` spider.
+- [ ] Validate collection in the container.
+
+## Phase 6: JSON Export and Aggregation
+
+- [ ] Implement normalization, validation, deduplication, and date filtering.
+- [ ] Implement atomic deterministic JSON publication.
+- [ ] Produce source and consolidated event files and metadata.
+- [ ] Test valid empty collections and preservation of previous output.
+
+## Phase 7: GitHub Actions Automation
+
+- [ ] Add pull-request linting, formatting, and tests.
+- [ ] Add guarded daily and manual collection workflows.
+- [ ] Prevent overlapping runs and preserve successful output.
+
+## Phase 8: MVP Engineering Review
+
+- [ ] Run the complete test and quality suite.
+- [ ] Review data contract, source assumptions, operational behavior, and
+      documentation.

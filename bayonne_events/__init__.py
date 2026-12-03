@@ -1,0 +1,1 @@
+"""Bayonne event aggregation platform."""
