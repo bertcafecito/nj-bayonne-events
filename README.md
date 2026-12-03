@@ -35,6 +35,28 @@ Run **Dev Containers: Rebuild Container** after changes to the container
 configuration. To refresh dependencies after editing `pyproject.toml`, run
 `python -m pip install -e '.[dev]'` in the container terminal.
 
+## Use host Git credentials
+
+Open the workspace with **Dev Containers: Reopen in Container**. VS Code
+copies the host `.gitconfig` on startup and reuses a configured host credential
+helper for HTTPS remotes. The container also registers this workspace path in
+its own Git configuration so Git accepts the mounted checkout when file
+ownership differs from the container user. For SSH remotes, start the SSH agent on the host and load
+the key you already use for Git with `ssh-add` before opening the container.
+On Windows, the agent is the **OpenSSH Authentication Agent** service.
+[VS Code guide to sharing Git credentials](https://code.visualstudio.com/remote/advancedcontainers/sharing-git-credentials)
+
+In the VS Code container terminal, check your Git identity and remote access:
+
+```sh
+git status
+git var GIT_AUTHOR_IDENT
+git ls-remote origin HEAD
+```
+
+For SSH, `ssh-add -l` in the container terminal also shows whether the
+forwarded agent has a key loaded.
+
 ## Installed development tools
 
 The container installs the project dependencies and development tools defined

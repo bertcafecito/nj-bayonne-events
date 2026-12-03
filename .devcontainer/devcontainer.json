@@ -7,6 +7,7 @@
   "remoteUser": "vscode",
   "onCreateCommand": "mkdir -p -m 700 /home/vscode/.codex",
   "postCreateCommand": "python -m pip install --upgrade pip && python -m pip install -e '.[dev]'",
+  "postStartCommand": "git config --global --fixed-value --replace-all safe.directory \"$(pwd -P)\" \"$(pwd -P)\"",
   "customizations": {
     "vscode": {
       "settings": {

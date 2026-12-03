@@ -15,6 +15,8 @@ is checked only after the corresponding work is implemented and validated.
       execution, workspace write access and persistence, Python, editable
       installation, Scrapy and Pytest availability, and both Ruff checks.
 - [x] Verify **Dev Containers: Reopen in Container** in the VS Code UI.
+- [ ] Verify [host Git identity and remote access](../README.md#use-host-git-credentials)
+      from the reopened container.
 
 The checked CLI validation reflects the previous run. A fresh validation is
 pending because the current Windows session received access-denied errors
