@@ -79,10 +79,14 @@ and reproduced 119 distinct events in the default window.
 
 ## Phase 6: JSON Export and Aggregation
 
-- [ ] Implement normalization, validation, deduplication, and date filtering.
-- [ ] Implement atomic deterministic JSON publication.
-- [ ] Produce source and consolidated event files and metadata.
-- [ ] Test valid empty collections and preservation of previous output.
+- [x] Implement normalization, validation, deduplication, and date filtering.
+- [x] Implement atomic deterministic JSON publication.
+- [x] Produce source and consolidated event files and metadata.
+- [x] Test valid empty collections and preservation of previous output.
+
+The live Dev Container collection produced and validated 119 events in
+both output arrays and recorded the successful run in metadata. The
+48-test offline suite and both Ruff checks passed.
 
 ## Phase 7: GitHub Actions Automation
 

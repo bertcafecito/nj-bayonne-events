@@ -73,3 +73,23 @@ A supplied all-day end must be later than the start.
   the UID and recurrence identity even when it lacks a title or a new start.
   Skip and log publishable records missing a required source UID, title, or
   usable start.
+
+## Publication
+
+Each source snapshot and `data/events/all.json` is an indented UTF-8 JSON
+array of events conforming to the event schema. Events are sorted by start
+instant and then by ID. For ordering and window overlap, all-day dates are
+interpreted at midnight in `America/New_York`. The published values retain
+their original date-only representation. Canceled events are excluded.
+
+`data/metadata.json` contains integer `schema_version` (currently `1`) and a
+`sources` object keyed by source identifier. Each source entry has:
+
+- `status`, either `success` or `failed`, for the latest attempt.
+- `event_count`, the number of records in the last successful snapshot.
+- `last_successful_collection`, an ISO 8601 UTC timestamp for the last
+  successful publication.
+
+A failed attempt retains the last successful count and timestamp. Both
+values are null if the source has never published successfully. A successful
+empty collection has a count of zero and publishes an empty array.

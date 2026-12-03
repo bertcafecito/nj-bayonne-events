@@ -1,5 +1,6 @@
 """Exercise the collection command against an offline HTTP feed."""
 
+import json
 import subprocess
 import sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -29,7 +30,19 @@ _FIXTURE = Path(__file__).parent / "fixtures" / "events.ics"
         ),
     ],
 )
-def test_collection_exit_status(status, body, robots, exit_code, log_message):
+def test_collection_exit_status(status, body, robots, exit_code, log_message, tmp_path):
+    source = "bayonne_public_library"
+    snapshot = tmp_path / "events" / f"{source}.json"
+    aggregate = tmp_path / "events" / "all.json"
+    metadata = tmp_path / "metadata.json"
+    snapshot.parent.mkdir()
+    for path in (snapshot, aggregate):
+        path.write_bytes(b"[\n]\n")
+    prior = {
+        "event_count": 0,
+        "last_successful_collection": "2026-03-01T00:00:00+00:00",
+    }
+    metadata.write_text(json.dumps({"schema_version": 1, "sources": {source: prior}}))
     feed_requests = []
 
     class FeedHandler(BaseHTTPRequestHandler):
@@ -64,6 +77,8 @@ def test_collection_exit_status(status, body, robots, exit_code, log_message):
                     "collect.BayonnePublicLibrarySpider.feed_url = sys.argv.pop(1);"
                     "raise SystemExit(collect.main())",
                     f"http://127.0.0.1:{server.server_port}/calendar",
+                    "--data-dir",
+                    str(tmp_path),
                     "--window-start",
                     "2026-03-08",
                     "--window-end",
@@ -80,6 +95,22 @@ def test_collection_exit_status(status, body, robots, exit_code, log_message):
 
     assert result.returncode == exit_code, result.stderr
     assert log_message in result.stderr
+
+    assert snapshot.read_bytes() == aggregate.read_bytes()
+    published = json.loads(snapshot.read_bytes())
+    updated = json.loads(metadata.read_bytes())
+    assert updated["schema_version"] == 1
+    entry = updated["sources"][source]
+    if exit_code:
+        assert snapshot.read_bytes() == b"[\n]\n"
+        assert entry == {**prior, "status": "failed"}
+    else:
+        assert len(published) == (6 if body == _FIXTURE.read_bytes() else 0)
+        assert entry["status"] == "success"
+        assert entry["event_count"] == len(published)
+        assert (
+            entry["last_successful_collection"] != prior["last_successful_collection"]
+        )
 
     if status == 429:
         first, second, third = feed_requests

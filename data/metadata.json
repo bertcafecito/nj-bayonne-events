@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "bayonne_public_library": {
+      "status": "success",
+      "event_count": 119,
+      "last_successful_collection": "2026-12-03T22:58:20.230506+00:00"
+    }
+  }
+}

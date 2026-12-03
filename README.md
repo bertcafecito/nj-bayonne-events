@@ -116,8 +116,17 @@ exclusive end dates, pass `-a window_start=YYYY-MM-DD -a window_end=YYYY-MM-DD`
 to Scrapy or `--window-start YYYY-MM-DD --window-end YYYY-MM-DD` to the Python
 command. An omitted end defaults to 90 days after the selected start.
 
-The spider emits standardized Scrapy items. Phase 6 covers publication of
-the source snapshot, consolidated JSON, and metadata.
+The Scrapy command emits standardized items. The Python command writes the
+library snapshot and consolidated event array to
+`data/events/bayonne_public_library.json` and `data/events/all.json`, and
+records source status, event count, and the last successful collection time in
+`data/metadata.json`. Use `--data-dir PATH` to choose another output directory.
+
+A successful empty collection writes empty arrays. A failed collection
+returns nonzero and preserves the last successful event files, count, and
+timestamp while recording the failure in metadata. See the
+[publication contract](docs/data-contract.md#publication) for the output
+format.
 
 ## Debugging and testing
 

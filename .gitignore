@@ -11,3 +11,5 @@ htmlcov/
 .env
 *.log
 data/events/*.json.tmp
+data/.*.json.*.tmp
+data/events/.*.json.*.tmp

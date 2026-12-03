@@ -1,0 +1,3441 @@
+[
+  {
+    "id": "ca7dff661b3110a326d12cf29454509372436276c3ebcbaa9a72bf60bf11af30",
+    "source_id": "LibCal-17197-17068932",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-03T14:30:00+00:00",
+    "end_datetime": "2026-12-03T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068932",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1f8f505b4367f1ddb7c9a4eb643157d6e715feaa0a429823d61cb97c2a2d2adc",
+    "source_id": "LibCal-17197-17701589",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-03T15:00:00+00:00",
+    "end_datetime": "2026-12-03T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701589",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "bd0c9fed683b63e8736f2e6285b2554cd763af6ec02227d90d9ca5db71f5ad40",
+    "source_id": "LibCal-17197-15955419",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - Arts & Crafts (Ages 6-10)",
+    "description": "The Arts & Crafts program is on Thursdays from 3:15-4 pm. It is for children aged 6-10 years old. Each week features themed crafts and stories. No advanced registration is required. Spots will be filled on a first come, first served basis. We ask that parents of children under 9 years old remain in the room during the program.",
+    "start_datetime": "2026-12-03T20:15:00+00:00",
+    "end_datetime": "2026-12-03T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955419",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "14f99d3ef13ba810613770ff85260b99b5e0951e138f0aeccbbd4ee8854a53cf",
+    "source_id": "LibCal-17197-17701623",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-03T23:30:00+00:00",
+    "end_datetime": "2026-12-04T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701623",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "eda019a2378a95b13a82f7dc7a5abf69d173433cbf548ff16ef134b826a83d8b",
+    "source_id": "LibCal-17197-17068933",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-04T14:30:00+00:00",
+    "end_datetime": "2026-12-04T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068933",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "e40b918434e8f235051780af327a07a908990bac03d21c6677a039ad550c57b3",
+    "source_id": "LibCal-17197-17877396",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-04T15:00:00+00:00",
+    "end_datetime": "2026-12-04T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17877396",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "21ac75f0a959309d7c0529e3cf1688588139c16992f847e543d231e4844c7f68",
+    "source_id": "LibCal-17197-15966290",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "CANCELLED - New Parent Support Group",
+    "description": "Join us at the Bayonne Public Library for a supportive community of new parents navigating the journey of parenthood! This group will be led by a local family chiropractor with specialized training in pediatric care and lactation support, @hudsonwellnessco. \n\nThis group, open to families with infants 0-24 months, is a community resource designed to provide connection and professional resources for families with infants in their first year of life. Come meet new parents and infants, ask questions, explore newborn topics, and share experiences in a safe and nurturing environment. The small group size ensures personalized attention and connection. Topics will vary based on group interests and needs. No advanced registration is required.\n\nThis group meets on Fridays from 10:30-11:30 am in the Small Programming Room on the following days:\n\n\n\tSeptember 25th\n\tOctober 23rd\n\tDecember 4th\n\n\nThis group also meets on Saturdays from 10:30-11:30 am in the Small Programming Room on the following days:\n\n\n\tSeptember 12th\n\tOctober 10th\n\tNovember 14th\n\tDecember 12th\n\n\nWe hope to see you there!",
+    "start_datetime": "2026-12-04T15:30:00+00:00",
+    "end_datetime": "2026-12-04T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Meeting",
+      " Social Work"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15966290",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "ee473fada296c80f22d694894944093775fd2ed5e2ec2a6fd60aef24344da469",
+    "source_id": "LibCal-17197-17701590",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-07T15:00:00+00:00",
+    "end_datetime": "2026-12-07T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B, Classrooms C&D"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701590",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "44244fd44516dc65dfc37027a795277d8ae1c437646558313bd44ec1b41616fb",
+    "source_id": "LibCal-17197-15952326",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Lapsit Program (Ages 18-24 Months)",
+    "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-07T16:00:00+00:00",
+    "end_datetime": "2026-12-07T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15952326",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "9174e50b5073ccf7a05d404d6e1c4abe98da1ce470b17e2ece5aba856622b9cf",
+    "source_id": "LibCal-17197-17613236",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-07T19:30:00+00:00",
+    "end_datetime": "2026-12-07T20:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17613236",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "50080b0f19bc0571feee61b7df817682688d1e283360501727e91c7879cce914",
+    "source_id": "LibCal-17197-17673985",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Family Game Night",
+    "description": "Join us at the Bayonne Public Library for a monthly Family Game Night! This event will run on Mondays from 6:30-8 pm in the Children’s Room on the following dates:\n\n\n\tOctober 19th\n\tNovember 16th\n\tDecember 7th\n\tJanuary 25th\n\tFebruary 22nd\n\tMarch 8th\n\n\nIt will be a night full of fun, laughter, and tons of family-friendly games! We’ll have games for a wide variety of ages to enjoy together including Magnatiles, Cards Against Humanity Family Edition, Dominoes, Flip 7, Jenga, Tapple, Count Your Chickens!, Hurry Up Chicken Butt, Noodle Knockout, Outfoxed!, Sushi Go, Moose Master, Creature Crash, Find My Behind, and more!\n\nNo advanced registration is required. We hope to see you there!\n",
+    "start_datetime": "2026-12-07T23:30:00+00:00",
+    "end_datetime": "2026-12-08T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17673985",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "10375d01c4f5297c327266465095bd7514204c6c5d0da1354870e472bc9f368a",
+    "source_id": "LibCal-17197-17627349",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "\"Healthy vs. Unhealthy Relationships for Tweens & Teens\" Workshop",
+    "description": "Join us at the Bayonne Public Library on Monday, December 7th at 7 pm in the Gallery for a special workshop “Healthy vs. Unhealthy Relationships for Tweens & Teens” by NJ4S Hudson County Partners in Prevention. This organization works to deliver comprehensive mental health support to K-12 students and families in Hudson County.\n\nThis workshop explains the components of healthy relationships including boundaries and consent. Students explore dating and romantic-related challenges through scenarios and questions focused on establishing boundaries, consent, and understanding healthy relationships.\n\nNo advanced registration is needed. We hope to see you there!",
+    "start_datetime": "2026-12-08T00:00:00+00:00",
+    "end_datetime": "2026-12-08T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Presentation",
+      " Social Work",
+      " Speaker",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17627349",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d5af26f8a8eacc261d9b34b3fd5b3e8b10efcb477d58783598eea2852291d86c",
+    "source_id": "LibCal-17197-15911702",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Intuitive Tarot Card Reading",
+    "description": "Join us at the Bayonne Public Library for intuitive tarot card reading classes for beginners!\n\nUnlock the power of tarot in this beginner friendly class with Bayonne tarot card reader, @tarot2thepeople! You’ll learn how to interpret the imagery and symbolism of the cards to spark your intuitive insights in order to start reading for yourself and others. \n\nThis class will meet on the following Mondays at 7 pm:\n\n\n\tJanuary 12th & 26th\n\tFebruary 9th & 23rd\n\tMarch 9th & 23rd\n\tApril 6th & 27th\n\tMay 4th & 18th\n\tJune 8th & 22nd\n\tJuly 13th & 20th\n\tAugust 10th & 24th\n\tSeptember 14th & 21st\n\tOctober 5th & 19th\n\tNovember 9th & 23rd\n\tDecember 7th & 21st\n\n\nThis class is intended for ages 18 and up. Advanced registration is required if you need to borrow a tarot card deck. Walk-ins are permitted if you have your own tarot card deck. No experience or materials necessary! \n\n \n",
+    "start_datetime": "2026-12-08T00:00:00+00:00",
+    "end_datetime": "2026-12-08T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Seniors",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15911702",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "91a46afcb511d124b8bff05eb0ec048eb51e04e31de81449798afd5bb858a7be",
+    "source_id": "LibCal-17197-17701591",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-08T15:00:00+00:00",
+    "end_datetime": "2026-12-08T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701591",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "28ddde009dee48fa5557312c23befefe3d968f81fae6975dedc55627c80e4586",
+    "source_id": "LibCal-17197-15955056",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
+    "description": "The Parent/Toddler program is on Tuesdays from 11 to 11:30 am. It is for children ages 2-3 years. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-08T16:00:00+00:00",
+    "end_datetime": "2026-12-08T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955056",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "03f30314e151d381169c6d2ccb95b55adeea0d3ebf9ccab5a6ace17fc7ed3ee2",
+    "source_id": "LibCal-17197-16916325",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Flu and COVID Vaccination Clinic",
+    "description": "Join us at the Bayonne Public Library for free Flu and COVID vaccination clinics!\n\nThere will be clinics from 1 to 5 pm in the 2nd Floor Gallery on the following Tuesdays or Thursdays: \n\n\n\tSeptember 24th\n\tOctober 22nd\n\tNovember 10th\n\tDecember 8th\n\n\nFlu and/or COVID vaccinations are available free of charge regardless of insurance status. \n\nPlease note that COVID shots are only available for ages 65 and older or anyone aged 6 months to 64 years those with pre-existing conditions. Flu shots are available for ages 3 years & older.\n\n***We have the updated 2026-2027 flu shot!***\n\nThis program is brought to you by the Hudson Regional Health Commission (HRHC) and the Bayonne Health Department. \n\nTo learn more, email hcvax@hudsonregional.gov \n\n\n",
+    "start_datetime": "2026-12-08T18:00:00+00:00",
+    "end_datetime": "2026-12-08T22:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Seniors",
+      " Social Work",
+      " Teen Events",
+      " Tween Events",
+      " Vaccination Clinic"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16916325",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "845e998395b4e90e0989578287ee668e50c0c671eb5fa3230ad111088c85260a",
+    "source_id": "LibCal-17197-17079379",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Free Childhood Vaccination Clinic (Ages 18 and Under)",
+    "description": "Join us at the Bayonne Public Library for free vaccination clinics for children! \n\nThere will be clinics from 2 to 5 pm in the 2nd Floor Gallery on the following Tuesdays: \n\n\n\tSeptember 8th\n\tOctober 13th\n\tNovember 10th\n\tDecember 8th\n\n\nThis program is brought to you by the Hudson Regional Health Commission (HRHC) and the Bayonne Health Department. \n\nAll the recommended childhood vaccinations required for school are available free of charge for children ages 18 and under without health insurance. Available vaccinations include: COVID-19, DTaP, Hepatitis A&B, HPV, Flu, Polio, MMR, Rotavirus, Varicella, RSV, and more.\n\n***We have the updated 2026-2027 flu shot!***\n\nWhat are the requirements for participating?\n\n\n\tYou must have no insurance OR be eligible for Medicaid OR be part of NJ FamilyCare Plan A\n\tYou must be 18 years old and under\n\n\n***Please note that anyone who is 18 & under and identifies as American Indian or Alaskan Native is eligible for the vaccinations regardless of their insurance status.***\n\nWhat do you need to do to participate?\n\nAdvanced registration is required. Register by going to https://hudsonregional.gov/vfc You will be contacted by an HRHC representative to confirm your eligibility and schedule your appointment! Registration closes one week prior to the clinic.\n\nTo learn more, email hcvax@hudsonregional.gov \n\n\n\n",
+    "start_datetime": "2026-12-08T18:00:00+00:00",
+    "end_datetime": "2026-12-08T22:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Children's Events",
+      " Teen Events",
+      " Tween Events",
+      " Vaccination Clinic"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17079379",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "45569a19e535844f4a5aafa30d740860dbf5e7ed90ab325063c7ab14378717cf",
+    "source_id": "LibCal-17197-17491185",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Women's Support  Group",
+    "description": "The group would provide a safe and welcoming space for women to discuss current challenges they may be facing, connect with others, and learn practical coping strategies and tools to support their emotional well-being. The meetings would be free of charge, held weekly, and open to women in the community.\n\n",
+    "start_datetime": "2026-12-09T00:00:00+00:00",
+    "end_datetime": "2026-12-09T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17491185",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "f6f880629716befdc468eb194f6424497b6496a03bdd3eb13fd90c317631f3ff",
+    "source_id": "LibCal-17197-16178896",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Yarn Group & Knitting Class",
+    "description": "Join Susan Averello at the Bayonne Public Library for a yarn group & knitting class! She has been knitting for over 30 years and she can also crochet. She has worked at Michaels as a knitting teacher and with Crafty Fox Studios until the studio closed. \n\nThe group will meet on Tuesdays from 7-8:30 pm in the Art & Music Room on the 2nd floor of the Bayonne Public Library.\n\nAll experience levels are welcome, including those who would like to learn. No registration is required. \n\nIf you are an experienced knitter or crocheter, please bring with you whatever project you're currently working on. Free knitting classes are available for teens and adults. Please bring size 8 knitting needles and a light colored, worsted weight yarn. \n\nFor more information, check the Facebook group, “Bayonne Yarn Group”.\n\n\n\n\n",
+    "start_datetime": "2026-12-09T00:00:00+00:00",
+    "end_datetime": "2026-12-09T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Adults",
+      " Arts & Crafts",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16178896",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "96dabc6fe1f47e26b0301336338e53c580715847f6d37371858951ed5f6d76c1",
+    "source_id": "LibCal-17197-17068934",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-09T14:30:00+00:00",
+    "end_datetime": "2026-12-09T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068934",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8b8fc8992daf0b962e8a0201c0a9eb1bacac8baa2d03488a02798379e5baaa44",
+    "source_id": "LibCal-17197-17701592",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-09T15:00:00+00:00",
+    "end_datetime": "2026-12-09T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701592",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "b1c5fb731384730d493e1586d7b08cbe1ea5f0f6ca4a22a34f6aab35a945396b",
+    "source_id": "LibCal-17197-15345192",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Red Foxes Senior Group",
+    "description": null,
+    "start_datetime": "2026-12-09T19:00:00+00:00",
+    "end_datetime": "2026-12-09T23:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15345192",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "937fcb48404ccfea88f6defe2e00e953f630faec065b9f2ad499d84a28796932",
+    "source_id": "LibCal-17197-15955207",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Story Time (Ages 4-5 Years Old)",
+    "description": "Story Time program is on Wednesdays from 3:15-4 pm. It is for children ages 4-5 years. Each week features themed crafts and stories. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
+    "start_datetime": "2026-12-09T20:15:00+00:00",
+    "end_datetime": "2026-12-09T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955207",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "7cdea07e9c27ea1e596bd21a1b395dd6026d82bcfff9cc3242e079089e24c338",
+    "source_id": "LibCal-17197-15977896",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Chess Club (Ages 8-18)",
+    "description": "Join us at Bayonne Public Library for a Chess Club with Phil Rosado! Phil is the author of “Mind Matter: Welcome to Chess!” This weekly class for ages 8-18 meets from 6-7 pm in the Children’s Room. Attendees will learn how to play chess and meet other novices. Advanced registration is required for every session that you plan to attend. Walk-ins will be included if space permits.\n\n\n\n",
+    "start_datetime": "2026-12-09T23:00:00+00:00",
+    "end_datetime": "2026-12-10T00:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15977896",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1fa142bac40cbffb356de907d8b50a79658693fcc5c04802bec775fff4d398be",
+    "source_id": "LibCal-17197-17485434",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Anime Nights!",
+    "description": "Are you obsessed with anime, manga, and all things Japan? Come hang out with us at the Bayonne Public Library with other fans who get it! Whether you’re into action-packed shonen, heart-melting rom-coms, or Studio Ghibli magic, there’s a place for you here! \n\nNo registration required, but patrons MUST be ages 9-18.\n\nSave the dates and join us for a night of otaku fun! Join us in the Art & Music Room on the second floor twice a month on Thursdays from 6:30pm - 8:30pm! Snacks ARE included! \n\n\n\tSept. 9th\n\tOct. 7th\n\tNov. 18th\n\tDec. 9th\n\n\nBring your friends, your fandoms, and your enthusiasm and let’s geek out together!\n\n \n\nPlaying Autumn 2026!\n\nSept. 9th - Demon Slayer: Infinity Castle\n\nOct. 7th - Death Note\n\nNov. 18th  -  Delicious in Dungeon \n\nDec. 9th - Witch Hat Atelier \n\n",
+    "start_datetime": "2026-12-09T23:30:00+00:00",
+    "end_datetime": "2026-12-10T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Movies",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17485434",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "ca2b13cb200e857937b7f87032610dac248dc56bb77806fa9dc41a7cba95af79",
+    "source_id": "LibCal-17197-17701624",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-09T23:30:00+00:00",
+    "end_datetime": "2026-12-10T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701624",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "f4d4a9f72f9606530398f588ba51e9ba67dda1a401e20740b7b47b15d47f42ee",
+    "source_id": "LibCal-17197-17505595",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Tiny Treasures Workshop with Magical Monkey Makery",
+    "description": "Join us at the Bayonne Public Library on Wednesday, December 9th from 6:30-8:30 pm in the Gallery for a Tiny Treasures making workshop with Magical Monkey Makery! \n\nThis workshop, for ages 13 and up, will let you get in touch with your creative side as you create pocket-sized art that you can carry with you! Project examples include personal keychain charms, wearable statement pieces, signature tags, and mini art magnets or pins.\n\nAdvanced registration is required. Walk-ins will be accommodated if space permits.\n\n",
+    "start_datetime": "2026-12-09T23:30:00+00:00",
+    "end_datetime": "2026-12-10T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Arts & Crafts",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17505595",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "f502f9decd992ce3edf970db405828a894a4eb9331eaabf055df681fd6073cf1",
+    "source_id": "LibCal-17197-17068935",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-10T14:30:00+00:00",
+    "end_datetime": "2026-12-10T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068935",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "016b45ef528b8acd3894930adb916bb463e2d699f767c96173b838ec3afc4c30",
+    "source_id": "LibCal-17197-17701593",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-10T15:00:00+00:00",
+    "end_datetime": "2026-12-10T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701593",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "0b652d07baba72f71206943113d5ee36f35d5744fe4b2145359433c567ba8702",
+    "source_id": "LibCal-17197-15955420",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Arts & Crafts (Ages 6-10)",
+    "description": "The Arts & Crafts program is on Thursdays from 3:15-4 pm. It is for children aged 6-10 years old. Each week features themed crafts and stories. No advanced registration is required. Spots will be filled on a first come, first served basis. We ask that parents of children under 9 years old remain in the room during the program.",
+    "start_datetime": "2026-12-10T20:15:00+00:00",
+    "end_datetime": "2026-12-10T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955420",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "550710ebc54670e4abb8f44ddb239d067f4df4b79e551f07e59959b37b8ee8ef",
+    "source_id": "LibCal-17197-17600203",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-10T22:30:00+00:00",
+    "end_datetime": "2026-12-11T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17600203",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "49c8975ae6c32c00addef085f905d1cda01e79117a6a3fa1a59a441d76f2e5bd",
+    "source_id": "LibCal-17197-16381877",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Jigsaw Puzzle Drop-In",
+    "description": "Join us at the Bayonne Public Library for Puzzle Group Night! The monthly puzzle group nights are drop-in and held on Thursdays from 6 to 8 pm in the Lobby of the Bayonne Public Library. Puzzle group nights will meet on the following evenings:\n\n\n\tFebruary 12th\n\tMarch 12th\n\tApril 9th\n\tMay 7th\n\tJune 11th\n\tJuly 9th\n\tAugust 13th\n\tSeptember 10th\n\tOctober 8th\n\tNovember 12th\n\tDecember 10th\n\n\nPuzzles will be available to do or you can bring your own puzzle! Come join us for some laughter, fun, and an opportunity to create beautiful puzzles.",
+    "start_datetime": "2026-12-10T23:00:00+00:00",
+    "end_datetime": "2026-12-11T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Lobby"
+    },
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16381877",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "53c2655cdd55027c5f13d4b13a5b6d879076621d52ca68569989c037e870d8f0",
+    "source_id": "LibCal-17197-17794781",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Paperback Sketchbook Making",
+    "description": "Join us at the Bayonne Public Library on Thursday, December 10th at 6:30 pm in the Art & Music Room for a Make-Your-Own Sketchbook class! This DIY sketchbook craft, led by Mads Sanden, will upcycle old materials into something new, cool, and unique! This activity is designed for kids ages 9 through 18. Advanced registration is required. Walk-ins will be accommodated if space permits.",
+    "start_datetime": "2026-12-10T23:30:00+00:00",
+    "end_datetime": "2026-12-11T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Art Classes",
+      " Children's Events",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17794781",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d43200c21ef2f8a0e1da33ecffe1c1dfdf499f426df6aea93896f433893804ce",
+    "source_id": "LibCal-17197-17701625",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-10T23:30:00+00:00",
+    "end_datetime": "2026-12-11T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701625",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "21c11163bd2c8a1095f60dc5478d21e0e288cb0bd8a71c4fc74e38eae8c31532",
+    "source_id": "LibCal-17197-17068936",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-11T14:30:00+00:00",
+    "end_datetime": "2026-12-11T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068936",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "49d56b3fdf2c30eef77aa3309874e0a8dec02e62ef497fe2c9ee384a65172aaa",
+    "source_id": "LibCal-17197-17877397",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-11T15:00:00+00:00",
+    "end_datetime": "2026-12-11T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17877397",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "3499ee49b984e00f3334a144adaab3e6d8e79a59832bf58895b976d7177a3849",
+    "source_id": "LibCal-17197-16389691",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Caregiver and Me Pilates Class",
+    "description": "Join the Bayonne Public Library for a “Caregiver and Me” Pilates class! The class will meet twice monthly from 10:30-11:30 am in Gallery on the following Fridays:\n\n\n\tMarch 13\n\tApril 24\n\tMay 29\n\tJune 26\n\tJuly 17 & 31\n\tAugust 14 & 28\n\tSeptember 4 & 18\n\tOctober 16 & 30\n\tNovember 13\n\tDecember 11 \n\n\nWhat is “Caregiver and Me” Pilates class? It’s a blend of gentle exercise and playful, child-friendly activities. It’s specially designed for caregivers to strengthen their bodies while introducing little ones to the joy of movement. With gentle Pilates exercises modified for both adults and kids, these classes create a space for connection, fitness, and fun.\n\nAdvanced registration is required. Please be sure to register individually for all classes you would like to attend. Walk-ins will be included if space permits.",
+    "start_datetime": "2026-12-11T15:30:00+00:00",
+    "end_datetime": "2026-12-11T16:15:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Fitness Class"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16389691",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "a6dae28be0dabb35ecb1c804fe44e00b23a073892db3c7883d9d5fd2fd834e6e",
+    "source_id": "LibCal-17197-18080911",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Family Yoga",
+    "description": "Join us at the Bayonne Public Library for Family Yoga with @imagineyogalucy! This is a monthly Saturday class from 10-11 am in the Gallery. This class will meet on the following days:\n\n\n\tJanuary 10th\n\tFebruary 21st\n\tMarch 14th\n\tApril 18th\n\tMay 2nd\n\tJune 6th\n\tSeptember 19th\n\tOctober 17th\n\tNovember 14th\n\tDecember 5th\n\n\nFamily Yoga will incorporate whole body movement yoga with a special storytime! All ages, skill levels, and ability levels are welcome. Advanced registration is required. Since this event is for families, please register ALL people who will be attending, not just the children. \n\nYou are welcome to bring your own yoga mat or you can borrow one that the library will provide. Get ready for a fun family time!\n\n",
+    "start_datetime": "2026-12-12T15:00:00+00:00",
+    "end_datetime": "2026-12-12T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Storytime",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18080911",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1529bdfd43ac6742a62b091c1b99b93ddebaa35ce75e1b5f3ce88d86399e91f2",
+    "source_id": "LibCal-17197-17512769",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "New Parent Support Group",
+    "description": "Join us at the Bayonne Public Library for a supportive community of new parents navigating the journey of parenthood! This group will be led by a local family chiropractor with specialized training in pediatric care and lactation support, @hudsonwellnessco. \n\nThis group, open to families with infants 0-24 months, is a community resource designed to provide connection and professional resources for families with infants in their first year of life. Come meet new parents and infants, ask questions, explore newborn topics, and share experiences in a safe and nurturing environment. The small group size ensures personalized attention and connection. Topics will vary based on group interests and needs. No advanced registration is required.\n\nThis group meets on Fridays from 10:30-11:30 am in the Small Programming Room on the following days:\n\n\n\tSeptember 25th\n\tOctober 23rd\n\tDecember 4th\n\n\nThis group also meets on Saturdays from 10:30-11:30 am in the Small Programming Room on the following days:\n\n\n\tSeptember 12th\n\tOctober 10th\n\tNovember 14th\n\tDecember 12th\n\n\nWe hope to see you there!\n\n\n",
+    "start_datetime": "2026-12-12T15:30:00+00:00",
+    "end_datetime": "2026-12-12T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Meeting",
+      " Social Work"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17512769",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8fcf7e7f82779851788b1910a9bf76d371368748491d92df4b7bb98464ef53d6",
+    "source_id": "LibCal-17197-16000090",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Little Spanish Scholars Bilingual Story Time",
+    "description": "Little Spanish Scholars presents a fun and interactive bilingual Spanish Story Time with music & movement. This class is for ages 1 to 5 and will be on Saturdays at 10:30 am in the Children’s Room of the Bayonne Public Library. The class will be on the following dates:\n\n\n\tJanuary 17th\n\tFebruary 28th\n\tMarch 7th\n\tApril 25th\n\tMay 16th\n\tJune 13th\n\tSeptember 26th\n\tOctober 24th\n\tNovember 21st\n\tDecember 12th\n\n\nIt is perfect for children and their caregivers who want to immerse themselves in the Spanish language through storytelling, song, and dance. Registration is required every session individually. Please register only the children who will attend, not the parents too. \n\nLittle Spanish Scholars presenta una divertida e interactiva hora del cuento en español bilingüe con música y movimiento. Esta clase es para niños de 1 a 5 años y se dictará los sábados a las 10:30 a. m. en la Sala de Niños de la Biblioteca Pública de Bayonne. La clase se dictará en las siguientes fechas: \n\n\n\t17 de Enero \n\t28 de Febrero \n\t7 de Marzo \n\t25 de Abril \n\t16 de Mayo \n\t13 de Junio \n\t26 de Septiembre \n\t24 de Octubre \n\t21 de Noviembre\n\t13 de Diciembre \n\n\nEs perfecta para niños y sus cuidadores que quieran sumergirse en el idioma español a través de la narración de cuentos, canciones y bailes. Es necesario registrarse para cada sesión individualmente. Por favor, registre solo a los niños que asistirán, no a los padres también.\n\n\n\n\n\n\n",
+    "start_datetime": "2026-12-12T15:30:00+00:00",
+    "end_datetime": "2026-12-12T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16000090",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8852ff6aaf44ef277006acfd72623056f20d6284605dca7a276eabfc9d76ab41",
+    "source_id": "LibCal-17197-17859085",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Russian Language Fall Fair",
+    "description": "Join us at the Bayonne Public Library on Saturday, December 12th at 2:30 pm in the Gallery for a Russian Fall Fair! Kids will recite songs and poems in Russian and celebrate the season. \n\nNo advanced registration is required. For more information, please contact Anna Kalogridis at avoytenko86@gmail.com",
+    "start_datetime": "2026-12-12T19:30:00+00:00",
+    "end_datetime": "2026-12-12T21:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Holidays",
+      " Storytime",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17859085",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "e49f860ffcc2bbbf5e8b3637cd8841381595bb4c6a771d03ce07c0beaab9935e",
+    "source_id": "LibCal-17197-17701594",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-14T15:00:00+00:00",
+    "end_datetime": "2026-12-14T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B, Classrooms C&D"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701594",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "67568b6dae7a70316d135237fd506074d42849693d4b05e973777241d8a3b873",
+    "source_id": "LibCal-17197-15952327",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Lapsit Program (Ages 18-24 Months)",
+    "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-14T16:00:00+00:00",
+    "end_datetime": "2026-12-14T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15952327",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "de025ebdc12f22c3cc9bf5f3b4c3475617fde8a086035f5edb5458a67f97d7f6",
+    "source_id": "LibCal-17197-17613237",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-14T19:30:00+00:00",
+    "end_datetime": "2026-12-14T20:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17613237",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "a2de6583ee8a71474f2488761630e2367fac82de1d2b70876f722d51453aa07d",
+    "source_id": "LibCal-17197-17590190",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Tween &Teen Art Club: Wooden Holiday Ornaments with Rose",
+    "description": "Join us on Monday, December 14th from 6:30-7:30pm for a Wooden Holiday Ornaments event. Decorate a beautiful, finished piece of wood, choose your favorite ribbon, and hang somewhere for all to see! All Art Club programs are for tweens and teens aged 9-18 and will take place in the Art & Music Room on the 2nd floor of the library. The supplies will be provided, just bring yourself and your creativity. Advanced registration is required for each session individually. Walk-ins will be accommodated if space permits. #Bayonne #BayonneNJ #ArtClub",
+    "start_datetime": "2026-12-14T23:30:00+00:00",
+    "end_datetime": "2026-12-15T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Art Classes",
+      " Arts & Crafts",
+      " Children's Events",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17590190",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "709d6028c79dd15e9101afac391f433027f9cc7149e62117021dc678abcda18f",
+    "source_id": "LibCal-17197-17701595",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-15T15:00:00+00:00",
+    "end_datetime": "2026-12-15T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701595",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "f5d9dd53386736031c42d3b7378b60953646747e74a8bf16c5affced605552db",
+    "source_id": "LibCal-17197-17517285",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "UCEDC Small Business Hybrid Event",
+    "description": "Join us at the Bayonne Public Library on Tuesday, December 15th and Thursday, December 17th in the Gallery or virtually via Zoom for two small business focused workshops presented by the Hudson County Economic Development Corporation (HCEDC)!\n\nOn December 15th from 10 am to 12 pm, attend a digital marketing workshop “Use YouTube to Grow Your Business”. This workshop will cover creating a YouTube channel, adding videos and organizing your channel, and promoting your business with video ads.\n\nOn December 17th from 10 am to 12 pm, attend a digital marketing workshop “Make Better Business Decisions with Analytics”. This workshop will cover an introduction to Google Analytics, creating and understanding reports, setting effective goals, and using analytics alongside other Google tools to help you make the best decisions for your business!\n\nAdvanced registration is required for Zoom attendance. \n\nRegistration for the YouTube workshop can be found here. \n\nRegistration for the Google Analytics workshop can be found here. \n\nFor those attending in person, one-on-one counseling is available for Hudson businesses! We hope to see you there!\n",
+    "start_datetime": "2026-12-15T15:00:00+00:00",
+    "end_datetime": "2026-12-15T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Presentation",
+      " Seniors",
+      " Social Work",
+      " Speaker",
+      " Virtual"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17517285",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "85b946ae15763516e773a778aa807e3643135870001f92ec96d7873ecf90040a",
+    "source_id": "LibCal-17197-15955057",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
+    "description": "The Parent/Toddler program is on Tuesdays from 11 to 11:30 am. It is for children ages 2-3 years. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-15T16:00:00+00:00",
+    "end_datetime": "2026-12-15T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955057",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "0197c7543a25f93c925e75bda891079530c6a97061f80784b893070872de0df2",
+    "source_id": "LibCal-17197-16203011",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Tween Dungeons & Dragons",
+    "description": "Watched Stranger Things and want to try some Dungeons & Dragons? Looking for a good after school activity? Used to play but can’t find enough friends for a campaign? Want to make some fun new friends?\n\nThen join us at the Bayonne Public Library for Dungeons & Dragons! What’s that? Dungeons & Dragons (D&D) is a fantasy tabletop role-playing game where the players form an adventuring party who explore fantasy worlds together as they embark on epic quests and level up in experience. \n\nThis every-other-Tuesday gaming session is run by a professional Dungeon Master on the following dates:\n\n\n\t\n\tJanuary 13 and 27\n\tFebruary 10 & 24\n\tMarch 10 & 24\n\tApril 7 & 21\n\tMay 5 & 19\n\tJune 2, 16, & 30\n\tJuly 14 & 28\n\tAugust 11 & 25\n\tSeptember 8 & 22\n\tOctober 6 & 20\n\tNovember 3 & 17\n\tDecember 1 & 15\n\t\n\n\nAges 9 to 12 meet from 4-6 pm and Ages 13  meet from 6:30-8:30 pm in the Small Programming Room of the Bayonne Public Library.\n\nAdvanced registration is required for every session individually. Walk-ins will be included if space permits.\n\n\n\n\n",
+    "start_datetime": "2026-12-15T21:00:00+00:00",
+    "end_datetime": "2026-12-15T23:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16203011",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "caa66edc520b7ba38d5de457b3368f8611366d1585720fb66e9ddeebc552f288",
+    "source_id": "LibCal-17197-15994580",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Adult Dungeons & Dragons",
+    "description": "Watched Stranger Things and want to try some Dungeons & Dragons? Looking for a good after school activity? Used to play but can’t find enough friends for a campaign? Want to make some fun new friends?\n\nThen join us at the Bayonne Public Library for Dungeons & Dragons! What’s that? Dungeons & Dragons (D&D) is a fantasy tabletop role-playing game where the players form an adventuring party who explore fantasy worlds together as they embark on epic quests and level up in experience. \n\nThis every-other-Tuesday gaming session is run by a professional Dungeon Master on the following dates:\n\n\n\tJanuary 13 and 27\n\tFebruary 10 & 24\n\tMarch 10 & 24\n\tApril 7 & 21\n\tMay 5 & 19\n\tJune 2, 16, & 30\n\tJuly 14 & 28\n\tAugust 11 & 25\n\tSeptember 8 & 22\n\tOctober 6 & 20\n\tNovember 3 & 17\n\tDecember 1 & 15\n\n\nAges 9 to 12 meet from 4-6 pm and Ages 13  meet from 6:30-8:30 pm in the Small Programming Room of the Bayonne Public Library.\n\n \n\nAdvanced registration is required for every session individually. Walk-ins will be included if space permits.\n\n\n\n",
+    "start_datetime": "2026-12-15T23:30:00+00:00",
+    "end_datetime": "2026-12-16T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15994580",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "5d9f5e5eaa9d025470febbaba0d3d31486efa084abc30bf33bfc65b1380aad33",
+    "source_id": "LibCal-17197-17491186",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Women's Support  Group",
+    "description": "The group would provide a safe and welcoming space for women to discuss current challenges they may be facing, connect with others, and learn practical coping strategies and tools to support their emotional well-being. The meetings would be free of charge, held weekly, and open to women in the community.\n\n",
+    "start_datetime": "2026-12-16T00:00:00+00:00",
+    "end_datetime": "2026-12-16T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17491186",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "a6105af7bd669e8b5fc1f3d54d11de2e35a02619a657c97a266f25a2381e876a",
+    "source_id": "LibCal-17197-16178898",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Yarn Group & Knitting Class",
+    "description": "Join Susan Averello at the Bayonne Public Library for a yarn group & knitting class! She has been knitting for over 30 years and she can also crochet. She has worked at Michaels as a knitting teacher and with Crafty Fox Studios until the studio closed. \n\nThe group will meet on Tuesdays from 7-8:30 pm in the Art & Music Room on the 2nd floor of the Bayonne Public Library.\n\nAll experience levels are welcome, including those who would like to learn. No registration is required. \n\nIf you are an experienced knitter or crocheter, please bring with you whatever project you're currently working on. Free knitting classes are available for teens and adults. Please bring size 8 knitting needles and a light colored, worsted weight yarn. \n\nFor more information, check the Facebook group, “Bayonne Yarn Group”.\n\n\n\n\n",
+    "start_datetime": "2026-12-16T00:00:00+00:00",
+    "end_datetime": "2026-12-16T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Adults",
+      " Arts & Crafts",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16178898",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "b93c9022814b1e8b1180277a931d534a15c46415d8040dcb8e945b239afa608f",
+    "source_id": "LibCal-17197-17068937",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-16T14:30:00+00:00",
+    "end_datetime": "2026-12-16T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068937",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "19158757c4f58af40b1d2dbd3da1dc2877984f2ad985241f1e9df560b0f26a12",
+    "source_id": "LibCal-17197-17701596",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-16T15:00:00+00:00",
+    "end_datetime": "2026-12-16T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701596",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "b5e46d534f0c219840a11873d241b6f70eff896d7da5aa3fa74eccdc04a93e56",
+    "source_id": "LibCal-17197-17700737",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Homeschool Lunch and Learn",
+    "description": "Join us at the Bayonne Public Library for an opportunity to meet other families who home school their children. This monthly event will be on Wednesdays from 2-3 pm in the Small Programming Room on the following dates:\n\n\n\tOctober 14th\n\tNovember 18th\n\tDecember 16th\n\n\nAdvanced registration is recommended but not required. Walk-ins will be accommodated if space permits. Bring a packed lunch and spend time learning together!\n\nA representative from ENJOY Homeschool New Jersey will be available to answer questions and provide information about homeschooling for attendees.\n",
+    "start_datetime": "2026-12-16T19:00:00+00:00",
+    "end_datetime": "2026-12-16T20:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Meeting",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17700737",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "66be18fe53a97afc81f7004d9c30579610176858b38782f2e2022cf77d5c74ee",
+    "source_id": "LibCal-17197-15955208",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Story Time (Ages 4-5 Years Old)",
+    "description": "Story Time program is on Wednesdays from 3:15-4 pm. It is for children ages 4-5 years. Each week features themed crafts and stories. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
+    "start_datetime": "2026-12-16T20:15:00+00:00",
+    "end_datetime": "2026-12-16T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955208",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "fe60cc6a5098c3a6ed4696c73dc3d2ef8279997243d6644dcf17734686df966c",
+    "source_id": "LibCal-17197-16001091",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Multiple Sclerosis Monthly Support Meeting",
+    "description": "Join the Bayonne Public Library and the Multiple Sclerosis Foundation for a monthly Multiple Sclerosis (MS) meeting. This meeting is a welcoming and supportive space for individuals living with MS, their families, and caregivers. \n\nEach session provides an opportunity to share experiences, learn practical tips for managing symptoms, and hear from guest speakers on topics related to health, wellness, & living well with MS. The group fosters connection, encouragement, and a sense of community, reminding members that they are not alone on their journey.\n\nThe group will meet on the following Wednesdays from 5-7 pm in Classrooms C&D\n\n\n\tJanuary 21st\n\tFebruary 18th\n\tMarch 18th\n\tApril 22nd\n\tMay 20th\n\tJune 24th\n\tJuly 22nd\n\tAugust 19th\n\tSeptember 23rd\n\tOctober 21st\n\tNovember 18th\n\tDecember 16th\n\n\nNo advanced registration is required. We hope to see you there!\n\n",
+    "start_datetime": "2026-12-16T22:00:00+00:00",
+    "end_datetime": "2026-12-17T00:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16001091",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "6ca75c244edb27804b068cc51951f9d5dd16a1f9da76ab8a0af7fb8cfe3eeee3",
+    "source_id": "LibCal-17197-15977897",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Chess Club (Ages 8-18)",
+    "description": "Join us at Bayonne Public Library for a Chess Club with Phil Rosado! Phil is the author of “Mind Matter: Welcome to Chess!” This weekly class for ages 8-18 meets from 6-7 pm in the Children’s Room. Attendees will learn how to play chess and meet other novices. Advanced registration is required for every session that you plan to attend. Walk-ins will be included if space permits.\n\n\n\n",
+    "start_datetime": "2026-12-16T23:00:00+00:00",
+    "end_datetime": "2026-12-17T00:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15977897",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "e5f539a329b65f7b6d8aaf69c0aba32b614af4d9aea048b358ddcecb4d679f7f",
+    "source_id": "LibCal-17197-17701626",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-16T23:30:00+00:00",
+    "end_datetime": "2026-12-17T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701626",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "78d066912dbb6f4b3088cf4436d97df8186e5897e07f052134c028b69fd2a92f",
+    "source_id": "LibCal-17197-15911874",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Evening Yoga Class",
+    "description": "Join us at the Bayonne Public Library for Evening Yoga classes with @imagineyogalucy! This is a bi-monthly Wednesday class from 7-8 pm in the Gallery. This class will meet on the following days:\n\n\n\tJanuary 7th and 21st\n\tFebruary 4th and 18th\n\tMarch 4th and 18th\n\tApril 8th and 22nd\n\tMay 6th\n\tJune 3rd and 17th\n\tJuly 1st and 22nd\n\tAugust 5th and 19th\n\tSeptember 9th and 23rd\n\tOctober 7th and 21st\n\tNovember 11th and 18th\n\tDecember 2nd and 16th\n\n\nAges 11  are invited to attend. All abilities, & skill levels welcome! Advanced registration is required for each session individually. Walk-ins will be accommodated if space permits. Bring your own mat or borrow one from the library! Join us for a calming and fun time!",
+    "start_datetime": "2026-12-17T00:00:00+00:00",
+    "end_datetime": "2026-12-17T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Fitness Class",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15911874",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "0e6304bc761d982a63d087269392743463e5247b14b513d4bd8e74bcf7b117a2",
+    "source_id": "LibCal-17197-17701597",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-17T15:00:00+00:00",
+    "end_datetime": "2026-12-17T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701597",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "2dcf04fdec1551ed2ef4be24df266342389f162751300fd7a9ff117343861045",
+    "source_id": "LibCal-17197-17517286",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "UCEDC Small Business Hybrid Event",
+    "description": "Join us at the Bayonne Public Library on Tuesday, December 15th and Thursday, December 17th in the Gallery or virtually via Zoom for two small business focused workshops presented by the Hudson County Economic Development Corporation (HCEDC)!\n\nOn December 15th from 10 am to 12 pm, attend a digital marketing workshop “Use YouTube to Grow Your Business”. This workshop will cover creating a YouTube channel, adding videos and organizing your channel, and promoting your business with video ads.\n\nOn December 17th from 10 am to 12 pm, attend a digital marketing workshop “Make Better Business Decisions with Analytics”. This workshop will cover an introduction to Google Analytics, creating and understanding reports, setting effective goals, and using analytics alongside other Google tools to help you make the best decisions for your business!\n\nAdvanced registration is required for Zoom attendance. \n\nRegistration for the YouTube workshop can be found here. \n\nRegistration for the Google Analytics workshop can be found here. \n\nFor those attending in person, one-on-one counseling is available for Hudson businesses! We hope to see you there!\n",
+    "start_datetime": "2026-12-17T15:00:00+00:00",
+    "end_datetime": "2026-12-17T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Adults",
+      " Presentation",
+      " Seniors",
+      " Social Work",
+      " Speaker",
+      " Virtual"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17517286",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "741d3dd4a25f70e63a3922ebc9a945d6df42d13a3494c65f7b7712b65724a7e7",
+    "source_id": "LibCal-17197-16425961",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Exploration Station",
+    "description": "Join us at the Bayonne Public Library for a monthly “Exploration Station” program in the Small Programming Room on the following Thursdays:\n\n\n\tFebruary 26th\n\tMarch 19th\n\tApril 23rd\n\tMay 28th\n\tJune 25th\n\tJuly 23rd\n\tAugust 20th\n\tSeptember 24th\n\tOctober 15th\n\tNovember 19th\n\tDecember 17th\n\n\nDiscover the magic of learning through hands-on, sensory play programs that are designed to engage toddlers and preschoolers in imaginative and educational activities. Each session is a journey through themed stations that stimulate children’s senses and curiosity while promoting early literacy, cognitive development, and improving social skills. \n\nThis program is for ages 5 and under. On each day, the program will run twice: once from 10-10:50 am and once from 11-11:50 am. Both sessions are the same. Advanced registration is required. Please register for only ONE of the two sessions. Please only register the children attending; do not register the adults attending. Walk-ins will be accommodated if space permits. We hope to see you there!",
+    "start_datetime": "2026-12-17T15:00:00+00:00",
+    "end_datetime": "2026-12-17T15:50:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16425961",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "206da27febb82f17b1c709e64fa0597c48df1d471e4e2543c0354f498ea879ca",
+    "source_id": "LibCal-17197-16425980",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Exploration Station",
+    "description": "Join us at the Bayonne Public Library for a monthly “Exploration Station” program in the Small Programming Room on the following Thursdays:\n\n\n\tFebruary 26th\n\tMarch 19th\n\tApril 23rd\n\tMay 28th\n\tJune 25th\n\tJuly 23rd\n\tAugust 20th\n\tSeptember 24th\n\tOctober 15th\n\tNovember 19th\n\tDecember 17th\n\n\nDiscover the magic of learning through hands-on, sensory play programs that are designed to engage toddlers and preschoolers in imaginative and educational activities. Each session is a journey through themed stations that stimulate children’s senses and curiosity while promoting early literacy, cognitive development, and improving social skills. \n\nThis program is for ages 5 and under. On each day, the program will run twice: once from 10-10:50 am and once from 11-11:50 am. Both sessions are the same. Advanced registration is required. Please register for only ONE of the two sessions. Please only register the children attending; do not register the adults attending. Walk-ins will be accommodated if space permits. We hope to see you there!",
+    "start_datetime": "2026-12-17T16:00:00+00:00",
+    "end_datetime": "2026-12-17T16:50:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16425980",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "40a566a1283d1ef4f1eb0945da0b12fb28efbba4f2c3966b3a7ab466e4f73751",
+    "source_id": "LibCal-17197-15955421",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Arts & Crafts (Ages 6-10)",
+    "description": "The Arts & Crafts program is on Thursdays from 3:15-4 pm. It is for children aged 6-10 years old. Each week features themed crafts and stories. No advanced registration is required. Spots will be filled on a first come, first served basis. We ask that parents of children under 9 years old remain in the room during the program.",
+    "start_datetime": "2026-12-17T20:15:00+00:00",
+    "end_datetime": "2026-12-17T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955421",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1118976a80121909aca84c112692877f88f89b8ca6d028e8ec989640ac668f20",
+    "source_id": "LibCal-17197-17600207",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-17T22:30:00+00:00",
+    "end_datetime": "2026-12-18T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17600207",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "c610dfd3afab69666326044db9e9ecedca74c7282c6c4bfb8e3e43d6540a3a18",
+    "source_id": "LibCal-17197-17701627",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-17T23:30:00+00:00",
+    "end_datetime": "2026-12-18T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom A, Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17701627",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "69acb591f9c14e85407db57aa8240542a7c2c5a2887a1b2ce29f66347c040c3f",
+    "source_id": "LibCal-17197-18011527",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Book Club: \"Good Spirits\"",
+    "description": "Join Bayonne Public Library and Mamas in Bayonne for our December 2026 Bayonne Book Club and Holiday Party! \n\nAll are welcomed and encouraged to attend. The genre / theme of the books chosen will vary. The discussions will be moderated by Bayonne local, Angela van Genderen (@angela_the_ninja).\n\nThis month’s meeting will be Thursday, December 17th at 7 pm at Thai O’Brien’s (478 Ave E). In celebration of the holiday season, we will be reading “Good Spirits” by B.K. Borison.\n\nPlease note, our book club and holiday party will only be in-person. No virtual attendance will be available.\n\nWhat’s the book about? Nolan Callahan intends to spend this holiday season exactly like every other; haunting the terrible people of Annapolis in his aimless existence as the Ghost of Christmas Past. Harriet York is a good person - or, at least, she tries to be. A people pleaser to her core, she always does what’s expected of her. So, when Nolan is assigned the sweeter-than-candy-canes antique shop owner for his holiday haunting, neither of them have any idea why. To escape one another, Harriet and Nolan must unravel the threads that bind them together – all by Christmas Eve. Hand in hand, they uncover each other’s pasts, but why is it that Nolan doesn’t want to let go? And might Harriet be the key to giving the Ghost of Christmas Past…a future?\n\nHow can you participate? Bayonne Public Library has eBook and eAudiobook copies available via hoopla as well as physical book copies. If you’d prefer to purchase your own physical copy, we recommend purchasing from The Little Boho Bookshop, our favorite local bookshop, located at 164A Broadway or online at https://thelittlebohobookshop.com/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "start_datetime": "2026-12-18T00:00:00+00:00",
+    "end_datetime": "2026-12-18T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Thai O'Brien's (478 Ave E)"
+    },
+    "categories": [
+      "Adults",
+      " Book Club",
+      " Seniors",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/calendar/BPL/BayBCDec2026",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "82546905e4e5d1a9f1e71270738c8030928858d0854fa78952f9d54e6405407d",
+    "source_id": "LibCal-17197-17068938",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2026-12-18T14:30:00+00:00",
+    "end_datetime": "2026-12-18T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068938",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "5e18fe11644d3cc54f773c7c812875137817494865389769b28bc603dab65d64",
+    "source_id": "LibCal-17197-17877398",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "ESL Class",
+    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the Bayonne Public Library on October 5th, 6th, and 7th from 10 am to 1 pm and on October 5th and 6th from 5 pm to 7:30 pm in Classroom B.***",
+    "start_datetime": "2026-12-18T15:00:00+00:00",
+    "end_datetime": "2026-12-18T17:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Adults",
+      " ESL",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17877398",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "540a74819d6151acfed5feb69c55a102312363d1102ded353d684130e8f45938",
+    "source_id": "LibCal-17197-17327870",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Music with Miss Julia (For 6 Months through 5 Years Old)",
+    "description": "Join us for Music with Miss Julia! This monthly early childhood education music class will be held on Wednesdays at 10 am in the Children’s Room of the Bayonne Public Library.\n\nThe classes will meet on:\n\n\n\tOctober 10th\n\tNovember 21st\n\tDecember 9th\n\n\nThis class is for ages 6 months through 5 years old. Sessions will include drums, tambourines, shakers, ukuleles, bubbles, parachute play, dancing, singing, scarves, and instrument exploration. \n\nAdvanced registration is required for all sessions individually. Walk-ins will be accommodated if space permits. Since this event is for children, please only register the children who will be attending, not the parents too. \n\n\n\n\n\n\n\n\n",
+    "start_datetime": "2026-12-19T15:00:00+00:00",
+    "end_datetime": "2026-12-19T15:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Music Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17327870",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "c949eebb1836afa359a2381c79c127826b2e005c2c88992ba26f4543eda2a209",
+    "source_id": "LibCal-17197-17797089",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "¡Buen Día! Bilingual Children's Story Time & Holiday Ornament Painting",
+    "description": "Celebrate Puerto Rican stories and holiday traditions at ¡Buen Día! Bilingual Children's Story Time, presented by the Boricua Community Building Center in partnership with Bayonne Public Library and Nuyorican Books!\n\nJoin Puerto Rican children's author Samantha J. Garcia-Sherpa, founder of Nuyorican Books, for an engaging bilingual reading featuring “I Am Boricua”, “ABCs for Baby Boricuas”, and “ABCs for Baby Boricuas: Pueblos”. Families will discover stories celebrating Puerto Rican identity, language, and heritage.\n\nFollowing story time, children will enjoy painting free wooden holiday ornaments to take home!\n\nThis free event, recommended for children ages 12 and under with their families, will take place on Saturday, December 19th from 12:30 to 2 pm in the Gallery of the Bayonne Public Library. \n\nAdvance registration is required. Please only register the children attending, not the adults. Walk-ins will be accommodated if space permits.\n\n \n\nStay Connected with BCBC\n\nWant to hear about future children's activities, cultural events, film screenings, and community initiatives at BCBC? Subscribe to the Boricua Community Building Center's newsletter: https://eepurl.com/i0ZhZA",
+    "start_datetime": "2026-12-19T17:30:00+00:00",
+    "end_datetime": "2026-12-19T19:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Children's Events",
+      " Holidays",
+      " Local Author",
+      " Storytime",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17797089",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1b3666a353ded1587a0a23c4545090aca087f6636f2f08b304de6baf25a237ff",
+    "source_id": "LibCal-17197-15952328",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Lapsit Program (Ages 18-24 Months)",
+    "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-21T16:00:00+00:00",
+    "end_datetime": "2026-12-21T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15952328",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d778a3e37c32e287f8850fd9a922415004a9cb149b3bb07b6a667a5cf74d7339",
+    "source_id": "LibCal-17197-17613238",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-21T19:30:00+00:00",
+    "end_datetime": "2026-12-21T20:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17613238",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "c76f60350747bd421999d78d91f603449a99a1eb625152a9fa146156f5486a31",
+    "source_id": "LibCal-17197-15911703",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Intuitive Tarot Card Reading",
+    "description": "Join us at the Bayonne Public Library for intuitive tarot card reading classes for beginners!\n\nUnlock the power of tarot in this beginner friendly class with Bayonne tarot card reader, @tarot2thepeople! You’ll learn how to interpret the imagery and symbolism of the cards to spark your intuitive insights in order to start reading for yourself and others. \n\nThis class will meet on the following Mondays at 7 pm:\n\n\n\tJanuary 12th & 26th\n\tFebruary 9th & 23rd\n\tMarch 9th & 23rd\n\tApril 6th & 27th\n\tMay 4th & 18th\n\tJune 8th & 22nd\n\tJuly 13th & 20th\n\tAugust 10th & 24th\n\tSeptember 14th & 21st\n\tOctober 5th & 19th\n\tNovember 9th & 23rd\n\tDecember 7th & 21st\n\n\nThis class is intended for ages 18 and up. Advanced registration is required if you need to borrow a tarot card deck. Walk-ins are permitted if you have your own tarot card deck. No experience or materials necessary! \n\n \n",
+    "start_datetime": "2026-12-22T00:00:00+00:00",
+    "end_datetime": "2026-12-22T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Seniors",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15911703",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d8dcbb7cedc6abae1563bbbc2e75a92645878e85df3d3c2339fac5bc318da7c1",
+    "source_id": "LibCal-17197-17620002",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "BBOED Principals' Meeting",
+    "description": "This is a private meeting of the Bayonne Board of Education Principals.",
+    "start_datetime": "2026-12-22T14:15:00+00:00",
+    "end_datetime": "2026-12-22T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17620002",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8ccbdc39467afa40883186ff825b869c946be50ec6fab1451618ff5f953db149",
+    "source_id": "LibCal-17197-15955058",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
+    "description": "The Parent/Toddler program is on Tuesdays from 11 to 11:30 am. It is for children ages 2-3 years. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-22T16:00:00+00:00",
+    "end_datetime": "2026-12-22T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955058",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "0d0cfb3b761da5f418fe8d958a2ab09d6e88884f02b361c231346f80e0828a00",
+    "source_id": "LibCal-17197-18138361",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Youth Center -Coco and Crafts with Santa",
+    "description": "The Bayonne Youth Center is hosting Coco & Crafts with Santa! Stop by and take a picture with Santa. We hope to see you there!",
+    "start_datetime": "2026-12-22T20:00:00+00:00",
+    "end_datetime": "2026-12-23T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18138361",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "82cc6de994241f12d80625cd7455bbaa6a430971690e9d9d3733675de773a20c",
+    "source_id": "LibCal-17197-16178900",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Yarn Group & Knitting Class",
+    "description": "Join Susan Averello at the Bayonne Public Library for a yarn group & knitting class! She has been knitting for over 30 years and she can also crochet. She has worked at Michaels as a knitting teacher and with Crafty Fox Studios until the studio closed. \n\nThe group will meet on Tuesdays from 7-8:30 pm in the Art & Music Room on the 2nd floor of the Bayonne Public Library.\n\nAll experience levels are welcome, including those who would like to learn. No registration is required. \n\nIf you are an experienced knitter or crocheter, please bring with you whatever project you're currently working on. Free knitting classes are available for teens and adults. Please bring size 8 knitting needles and a light colored, worsted weight yarn. \n\nFor more information, check the Facebook group, “Bayonne Yarn Group”.\n\n\n\n\n",
+    "start_datetime": "2026-12-23T00:00:00+00:00",
+    "end_datetime": "2026-12-23T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Adults",
+      " Arts & Crafts",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16178900",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "c10e109a7008561b34a270e9b6f9fdfb0781a8db3368e84fafa11a707e259049",
+    "source_id": "LibCal-17197-17491187",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Women's Support  Group",
+    "description": "The group would provide a safe and welcoming space for women to discuss current challenges they may be facing, connect with others, and learn practical coping strategies and tools to support their emotional well-being. The meetings would be free of charge, held weekly, and open to women in the community.\n\n",
+    "start_datetime": "2026-12-23T00:00:00+00:00",
+    "end_datetime": "2026-12-23T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17491187",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "80e97e5784926739cad4a9e391d9cbfc994d1ee3b8e9392fc488b85521c97c45",
+    "source_id": "LibCal-17197-14393666",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Self Help Group for the Visually Impaired",
+    "description": "Monthly meeting for the Visualy Impaired.",
+    "start_datetime": "2026-12-23T18:00:00+00:00",
+    "end_datetime": "2026-12-23T20:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Teen Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/14393666",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "69cd74ab68f075a350e2bb69bf4365e011032518f6a03cfd1d014151acae5e4d",
+    "source_id": "LibCal-17197-15955209",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Story Time (Ages 4-5 Years Old)",
+    "description": "Story Time program is on Wednesdays from 3:15-4 pm. It is for children ages 4-5 years. Each week features themed crafts and stories. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
+    "start_datetime": "2026-12-23T20:15:00+00:00",
+    "end_datetime": "2026-12-23T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955209",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "3d4e0ee30b1789f19545f4a01f9d3a6e167cb06caab0dd4181676b69f52c0cc5",
+    "source_id": "LibCal-17197-15914048",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Library Closed - Christmas Eve & Christmas Day",
+    "description": null,
+    "start_datetime": "2026-12-24",
+    "end_datetime": "2026-12-25",
+    "timezone": "America/New_York",
+    "all_day": true,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room, Classroom B, Classrooms C&D, Gallery, Small Programming Room"
+    },
+    "categories": [
+      "Holiday Closures"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15914048",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "dc3a1987c4414905983a11ea8c7041d54b98258de13a510aec90a5bc55a6d895",
+    "source_id": "LibCal-17197-15952329",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Lapsit Program (Ages 18-24 Months)",
+    "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-28T16:00:00+00:00",
+    "end_datetime": "2026-12-28T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15952329",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "926a3cb7678d5ef5af78e260ee02afc713f701aa8615f9e0318b0084d88d03a2",
+    "source_id": "LibCal-17197-17613239",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Book a Librarian",
+    "description": " \n\nDo you need help with an online application? Do you want to set up an email account but don’t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library’s “Book A Librarian” service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n● Online applications\n\n● Research including local history & genealogy\n\n● Using Library resources such as databases, ebooks, streaming TV & movies, and\n\nMango Languages\n\n● Setting up an email account\n\n● Scanning & emailing a document\n\n● And many other topics!\n\nAppointments are available to patrons with a valid Bayonne Public Library card in good\n\nstanding.\n\nPlease email refdesk@bayonnelibrary.org or call 201-858-6980 to schedule an appointment.\n\nPlease include your name, email, telephone, library card number, and the topic with which you\n\nwould like to receive assistance.\n\n#Bayonne #BayonneNJ #BookALibrarian\n\n\n\n",
+    "start_datetime": "2026-12-28T19:30:00+00:00",
+    "end_datetime": "2026-12-28T20:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Adults",
+      " Meeting",
+      " Seniors",
+      " Social Work",
+      " Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17613239",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "9bf3c2d61539fcd4dfb23ce2b78265d87cfef28acaaa842e0878e2d4e3b8a103",
+    "source_id": "LibCal-17197-15955059",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
+    "description": "The Parent/Toddler program is on Tuesdays from 11 to 11:30 am. It is for children ages 2-3 years. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.\n",
+    "start_datetime": "2026-12-29T16:00:00+00:00",
+    "end_datetime": "2026-12-29T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955059",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1a33908e4f438124a8e4d9513859e1c845fcd45ba25717c48efaf3c926264e46",
+    "source_id": "LibCal-17197-17491188",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Women's Support  Group",
+    "description": "The group would provide a safe and welcoming space for women to discuss current challenges they may be facing, connect with others, and learn practical coping strategies and tools to support their emotional well-being. The meetings would be free of charge, held weekly, and open to women in the community.\n\n",
+    "start_datetime": "2026-12-30T00:00:00+00:00",
+    "end_datetime": "2026-12-30T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classroom B"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17491188",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1c14aee1e066e3a4199674588693fa1a61831fbce99449b22f6904d6b340bf9f",
+    "source_id": "LibCal-17197-16178901",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Yarn Group & Knitting Class",
+    "description": "Join Susan Averello at the Bayonne Public Library for a yarn group & knitting class! She has been knitting for over 30 years and she can also crochet. She has worked at Michaels as a knitting teacher and with Crafty Fox Studios until the studio closed. \n\nThe group will meet on Tuesdays from 7-8:30 pm in the Art & Music Room on the 2nd floor of the Bayonne Public Library.\n\nAll experience levels are welcome, including those who would like to learn. No registration is required. \n\nIf you are an experienced knitter or crocheter, please bring with you whatever project you're currently working on. Free knitting classes are available for teens and adults. Please bring size 8 knitting needles and a light colored, worsted weight yarn. \n\nFor more information, check the Facebook group, “Bayonne Yarn Group”.\n\n\n\n\n",
+    "start_datetime": "2026-12-30T00:00:00+00:00",
+    "end_datetime": "2026-12-30T01:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Adults",
+      " Arts & Crafts",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/16178901",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "f8d260d6741b22e078cc80c17328a4da8069688abb013b1578a697ce15670975",
+    "source_id": "LibCal-17197-15955210",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Story Time (Ages 4-5 Years Old)",
+    "description": "Story Time program is on Wednesdays from 3:15-4 pm. It is for children ages 4-5 years. Each week features themed crafts and stories. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
+    "start_datetime": "2026-12-30T20:15:00+00:00",
+    "end_datetime": "2026-12-30T21:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Storytime"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15955210",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "321ef1a8c9797951469468453cd24aa340c43f552760b0bdace13f9fea2f28dc",
+    "source_id": "LibCal-17197-15914063",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Library Closed - New Year's Eve and New Year's Day",
+    "description": null,
+    "start_datetime": "2026-12-31",
+    "end_datetime": "2027-01-01",
+    "timezone": "America/New_York",
+    "all_day": true,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room, Classroom B, Classrooms C&D, Gallery, Small Programming Room"
+    },
+    "categories": [
+      "Holiday Closures"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/15914063",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "434a8b132c658766c05f3dcb7676ca18d37f8e2d81a2e3e8d5f1b1246955de46",
+    "source_id": "LibCal-17197-18140970",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Kidney Wellness Workshop",
+    "description": "This interactive class, led by certified kidney care educators will provide you with the knowledge to protect your kidney health. Whether you are looking to prevent kidney disease, manage existing conditions, or simply learn more about these vital organs, this class is for you.",
+    "start_datetime": "2027-01-05T15:30:00+00:00",
+    "end_datetime": "2027-01-05T18:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Speaker"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18140970",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8791afdc6497e1d77f152ef8065cf0afadb2c8152c3119205efaef28a246e691",
+    "source_id": "LibCal-17197-17741938",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-01-06T14:30:00+00:00",
+    "end_datetime": "2027-01-06T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17741938",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "fe9d165bfe596158e54fd4d961885c11f348579cb80bab3f7c6287126648c9d7",
+    "source_id": "LibCal-17197-17590250",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Tween &Teen Art Club: New Year Vision Boards with Izzy",
+    "description": "Join us on Thursday, January 7th from 6:30-7:30pm for a New Year Vision Boards event. Unleash your creativity through the art of collage and set goals for the new year. All Art Club programs are for tweens and teens aged 9-18 and will take place in the Art & Music Room on the 2nd floor of the library. The supplies will be provided, just bring yourself and your creativity. Advanced registration is required for each session individually. Walk-ins will be accommodated if space permits. #Bayonne #BayonneNJ #ArtClub",
+    "start_datetime": "2027-01-07T23:30:00+00:00",
+    "end_datetime": "2027-01-08T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Art Classes",
+      " Arts & Crafts",
+      " Children's Events",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17590250",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "41d11ffd2ae279d291a73c304af40f52c865a7a715e68ddae4c2600795e5aece",
+    "source_id": "LibCal-17197-17741939",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-01-08T14:30:00+00:00",
+    "end_datetime": "2027-01-08T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17741939",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "ff89ab9156383b8e3d873fc47fb3820c7f7e2800e58d010803fa7464ead9027e",
+    "source_id": "LibCal-17197-18049218",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Read to a Dog",
+    "description": "\n\nJoin us at the Bayonne Public Library for our “Read to a Dog” program! \n\nMeet Lucy the Golden Retriever! Each child will have a few minutes to read to Lucy and practice their reading skills. Please either bring the book you would like to read or arrive a few minutes early so that you have time to choose one at the library.\n\n \n\nAdvanced registration is required. Walk-ins will be included if space permits.\n\n*** Please make sure you are comfortable being around dogs and have no allergies before registering. ***\n\nLucy has been a therapy dog since 2023. She is an AKC golden retriever. She has earned all her AKC canine good citizen titles: CGC, CGCA, CGCU and the AKC therapy dog title. She has also earned her AKC novice trick dog title.\n\n\n\n",
+    "start_datetime": "2027-01-09T17:00:00+00:00",
+    "end_datetime": "2027-01-09T18:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " Storytime",
+      " Therapy Dog",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18049218",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "59aaed27966d08ecbcc82814504d9da96215afb4b2df3c16b8f53954e6c5f674",
+    "source_id": "LibCal-17197-17068939",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-01-13T14:30:00+00:00",
+    "end_datetime": "2027-01-13T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068939",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "6c8e30eaaee9e0ed81d096432d029091eb570a25ff279572735da5caa6138355",
+    "source_id": "LibCal-17197-18049378",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Red Foxes Senior Group",
+    "description": "Monthly Meeting",
+    "start_datetime": "2027-01-13T19:00:00+00:00",
+    "end_datetime": "2027-01-13T23:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18049378",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "a6942853867de65c6adeb843581ebe98b3a063267ce34176b4c5b730fc83ab1d",
+    "source_id": "LibCal-17197-17068940",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-01-14T14:30:00+00:00",
+    "end_datetime": "2027-01-14T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068940",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "91cbeea71a2807f3939bacde6cc1dd0ec62c66302a107ba6551520ede796cfee",
+    "source_id": "LibCal-17197-17068941",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-01-15T14:30:00+00:00",
+    "end_datetime": "2027-01-15T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068941",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "4ef3dc77317fc656ab912f34dc91424f050d7162b78d5e898dd729a2fa55fd83",
+    "source_id": "LibCal-17197-17620003",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "BBOED Principals' Meeting",
+    "description": "This is a private meeting of the Bayonne Board of Education Principals.",
+    "start_datetime": "2027-01-19T14:15:00+00:00",
+    "end_datetime": "2027-01-19T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17620003",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "8eff93b0f15b2409c90841bab51491143ddec9c28b8fbfb997acb15794637985",
+    "source_id": "LibCal-17197-18049893",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Exploration Station",
+    "description": "Join us at the Bayonne Public Library for a monthly “Exploration Station” program in the Small Programming Room on the following Thursdays:\n\n\n\tJanuary 21st\n\tFebruary 18th\n\tMarch 18th\n\tApril 15th\n\tMay 20th\n\tJune 17th\n\tJuly 15th\n\tAugust 19th\n\tSeptember 16th\n\tOctober 21st\n\tNovember 18th\n\tDecember 16th\n\n\nDiscover the magic of learning through hands-on, sensory play programs that are designed to engage toddlers and preschoolers in imaginative and educational activities. Each session is a journey through themed stations that stimulate children’s senses and curiosity while promoting early literacy, cognitive development, and improving social skills. \n\nThis program is for ages 5 and under. On each day, the program will run twice: once from 10-10:50 am and once from 11-11:50 am. Both sessions are the same. Advanced registration is required. Please register for only ONE of the two sessions. Please only register the children attending; do not register the adults attending. Registration is required for each session individually. Walk-ins will be accommodated if space permits. We hope to see you there!\n\n",
+    "start_datetime": "2027-01-21T15:00:00+00:00",
+    "end_datetime": "2027-01-21T15:50:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18049893",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d1d9e52e425d3eb68c944c5398470ef4c861a3b5fc2023b133a2636966833c1d",
+    "source_id": "LibCal-17197-17869048",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "How to Use ChatGPT: A Hands-On Introduction",
+    "description": "Curious about ChatGPT? In this beginner-friendly class, you’ll practice asking questions, refining your requests, and using ChatGPT for everyday tasks such as drafting messages, planning activities, and exploring new topics. We’ll also discuss protecting your privacy and checking answers for accuracy. No previous experience with ChatGPT is needed.\n\nRegistration is required.",
+    "start_datetime": "2027-01-21T23:00:00+00:00",
+    "end_datetime": "2027-01-22T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Tech Classes"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17869048",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1d8cd8e42495ce08cd0a2bb72b191ee277e0d12e81c251c664f944b3e8a47302",
+    "source_id": "LibCal-17197-17765731",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "The Vazopolos' Music School-New Year's Piano Recital Practice",
+    "description": "Practice for the recital.",
+    "start_datetime": "2027-01-23T18:00:00+00:00",
+    "end_datetime": "2027-01-23T21:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Concerts"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17765731",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "7a6007cf4ca257f34f88689e76b576a6769a3c97b3c291ec19e31ed6667df7de",
+    "source_id": "LibCal-17197-17673986",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Family Game Night",
+    "description": "Join us at the Bayonne Public Library for a monthly Family Game Night! This event will run on Mondays from 6:30-8 pm in the Children’s Room on the following dates:\n\n\n\tOctober 19th\n\tNovember 16th\n\tDecember 7th\n\tJanuary 25th\n\tFebruary 22nd\n\tMarch 8th\n\n\nIt will be a night full of fun, laughter, and tons of family-friendly games! We’ll have games for a wide variety of ages to enjoy together including Magnatiles, Cards Against Humanity Family Edition, Dominoes, Flip 7, Jenga, Tapple, Count Your Chickens!, Hurry Up Chicken Butt, Noodle Knockout, Outfoxed!, Sushi Go, Moose Master, Creature Crash, Find My Behind, and more!\n\nNo advanced registration is required. We hope to see you there!\n",
+    "start_datetime": "2027-01-25T23:30:00+00:00",
+    "end_datetime": "2027-01-26T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17673986",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "191b0ce503e571466d5cdcc0e8a809e1409d1756df8d2871d96523acfaaaf29b",
+    "source_id": "LibCal-17197-17765729",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "The Vazopolos' Music School-New Year's Piano Recital",
+    "description": null,
+    "start_datetime": "2027-01-30T16:30:00+00:00",
+    "end_datetime": "2027-01-30T21:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Gallery"
+    },
+    "categories": [
+      "Concerts"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17765729",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "69a0578e81af982701f6f20585faa3d76f52f84683d61ec1f54d8a5f3d6b3154",
+    "source_id": "LibCal-17197-18140971",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Kidney Wellness Workshop",
+    "description": "This interactive class, led by certified kidney care educators will provide you with the knowledge to protect your kidney health. Whether you are looking to prevent kidney disease, manage existing conditions, or simply learn more about these vital organs, this class is for you.",
+    "start_datetime": "2027-02-02T15:30:00+00:00",
+    "end_datetime": "2027-02-02T18:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Speaker"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18140971",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "3bcbd7c877709a3980ed29f10fe6b58ca7ee1fbe799c5f20851d47565214787e",
+    "source_id": "LibCal-17197-17068942",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-02-03T14:30:00+00:00",
+    "end_datetime": "2027-02-03T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068942",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "a6bcdb05fd35eb27f2de6391e28a1a5eb30256463281b6ea1b81bb4b95f7d3c1",
+    "source_id": "LibCal-17197-17068943",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-02-04T14:30:00+00:00",
+    "end_datetime": "2027-02-04T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068943",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "971c95825e36c47a4c1f9ae7b875243c24de47473584f7a7bc092c3b23b88891",
+    "source_id": "LibCal-17197-17068944",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-02-05T14:30:00+00:00",
+    "end_datetime": "2027-02-05T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068944",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "6579c41fb0c7a30150e1ac1a57875f9e593800666b504aefd6ff85143c7a2941",
+    "source_id": "LibCal-17197-17068945",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-02-10T14:30:00+00:00",
+    "end_datetime": "2027-02-10T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068945",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "ebd8ac1f0c8dba670de7d84cb2fc891ff4b5f76293f90044653d694246e4e71d",
+    "source_id": "LibCal-17197-18049379",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Red Foxes Senior Group",
+    "description": "Monthly Meeting",
+    "start_datetime": "2027-02-10T19:00:00+00:00",
+    "end_datetime": "2027-02-10T23:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Seniors"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18049379",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "0d2bc5845439ddd933788e0ee1ccb998d0e9062717115b6b52fbe022b68ab0b1",
+    "source_id": "LibCal-17197-18012974",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Tween & Teen Art Club: Bedazzling with Lauren",
+    "description": "\n\nJoin us on Wednesday, February 10th from 6:30-7:30pm for a Bedazzling program! All Art Club programs are for tweens and teens aged 9-18 and will take place in the Art & Music Room on the 2nd floor of the library. The supplies will be provided, just bring yourself and your creativity. If you would like, you may bring in an item you want to bedazzle! If you do not bring anything in, there will also be items available for you. Advanced registration is required for each session individually. Walk-ins will be accommodated if space permits. #Bayonne #BayonneNJ #ArtClub\n\n",
+    "start_datetime": "2027-02-10T23:30:00+00:00",
+    "end_datetime": "2027-02-11T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Art & Music"
+    },
+    "categories": [
+      "Art Classes",
+      " Arts & Crafts",
+      " Children's Events",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18012974",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "9d03acbfa06a18ee3a1714fbd73dc87fa9b90b8230f6580a257c9d6a642a8b6d",
+    "source_id": "LibCal-17197-17620004",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "BBOED Principals' Meeting",
+    "description": "This is a private meeting of the Bayonne Board of Education Principals.",
+    "start_datetime": "2027-02-16T14:15:00+00:00",
+    "end_datetime": "2027-02-16T16:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Meeting"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17620004",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "107d6d6d7be51cb80820a144d276792e213faff32a3b9d940cd71f8390461ed7",
+    "source_id": "LibCal-17197-17841330",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "\"Birds in the Neighborhood and the Birdseed Bar\" Presentation",
+    "description": "Join us at the Bayonne Public Library on Tuesday, February 16th at 4 pm OR 6:30 pm in the Small Programming Room for an interactive \"Birds in the Neighborhood\" presentation! \n\nThis presentation by Birds with Benefits Birdseed features twelve birds that are relatively easy to spot in Northern New Jersey: blue jay, northern cardinal, goldfinch, house finch, house sparrow, mourning dove, pigeon, chickadee, red-bellied woodpecker, red-winged blackbird, and the american crow. \n\nParticipants will learn how to visually identify each bird, listen to the calls or songs of each bird, and discuss the birds' favorite foods.  \n\nAfter the talk, participants will visit the \"Birdseed Bar\" and use a colorful birdfeeding chart to create a custom seed mix that will attract their favorite birds. Glass mason jar mugs (and lids) will be provided so participants can bring their birdseed home in a zero-waste container.\n\nThis program is aimed at ages 5 through 12. Advanced registration is required. Walk-ins will be accommodated if space permits. Both presentations are identical, so please only register for one of the sessions. We hope to see you there!\n\n\n\n",
+    "start_datetime": "2027-02-16T21:00:00+00:00",
+    "end_datetime": "2027-02-16T22:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Presentation",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17841330",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "cd61c0640e84383e370292ebbef95bfbe18f5ce24433b8e3ee797e39279d3a2e",
+    "source_id": "LibCal-17197-17841340",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "\"Birds in the Neighborhood and the Birdseed Bar\" Presentation",
+    "description": "Join us at the Bayonne Public Library on Tuesday, October 13th at 4 pm OR 6:30 pm in the Small Programming Room for an interactive \"Birds in the Neighborhood\" presentation! \n\nThis presentation by Birds with Benefits Birdseed features twelve birds that are relatively easy to spot in Northern New Jersey: blue jay, northern cardinal, goldfinch, house finch, house sparrow, mourning dove, pigeon, chickadee, red-bellied woodpecker, red-winged blackbird, and the american crow. \n\nParticipants will learn how to visually identify each bird, listen to the calls or songs of each bird, and discuss the birds' favorite foods.  \n\nAfter the talk, participants will visit the \"Birdseed Bar\" and use a colorful birdfeeding chart to create a custom seed mix that will attract their favorite birds. Glass mason jar mugs (and lids) will be provided so participants can bring their birdseed home in a zero-waste container.\n\nThis program is aimed at ages 5 through 12. Advanced registration is required. Walk-ins will be accommodated if space permits. Both presentations are identical, so please only register for one of the sessions. We hope to see you there!",
+    "start_datetime": "2027-02-16T23:30:00+00:00",
+    "end_datetime": "2027-02-17T00:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Arts & Crafts",
+      " Children's Events",
+      " Presentation",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17841340",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "d4ac2ef120ca47b5ead9a4650630a96499fcc8d8d50e312de101be46d903a01a",
+    "source_id": "LibCal-17197-17068946",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Bayonne Public Schools Class Visit",
+    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+    "start_datetime": "2027-02-17T14:30:00+00:00",
+    "end_datetime": "2027-02-17T16:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "School Visit"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17068946",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "1734bb622abd1e42890a35cbb336c50ba0ca15842875218f074c41328193598d",
+    "source_id": "LibCal-17197-18049894",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Exploration Station",
+    "description": "Join us at the Bayonne Public Library for a monthly “Exploration Station” program in the Small Programming Room on the following Thursdays:\n\n\n\tJanuary 21st\n\tFebruary 18th\n\tMarch 18th\n\tApril 15th\n\tMay 20th\n\tJune 17th\n\tJuly 15th\n\tAugust 19th\n\tSeptember 16th\n\tOctober 21st\n\tNovember 18th\n\tDecember 16th\n\n\nDiscover the magic of learning through hands-on, sensory play programs that are designed to engage toddlers and preschoolers in imaginative and educational activities. Each session is a journey through themed stations that stimulate children’s senses and curiosity while promoting early literacy, cognitive development, and improving social skills. \n\nThis program is for ages 5 and under. On each day, the program will run twice: once from 10-10:50 am and once from 11-11:50 am. Both sessions are the same. Advanced registration is required. Please register for only ONE of the two sessions. Please only register the children attending; do not register the adults attending. Registration is required for each session individually. Walk-ins will be accommodated if space permits. We hope to see you there!\n\n",
+    "start_datetime": "2027-02-18T15:00:00+00:00",
+    "end_datetime": "2027-02-18T15:50:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Small Programming Room"
+    },
+    "categories": [
+      "Children's Events",
+      " STEM/STEAM"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18049894",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "6709a334202f2a7aff5b83b9846969aac444b5f70d90bb666440a8bd57ecc949",
+    "source_id": "LibCal-17197-17673987",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Family Game Night",
+    "description": "Join us at the Bayonne Public Library for a monthly Family Game Night! This event will run on Mondays from 6:30-8 pm in the Children’s Room on the following dates:\n\n\n\tOctober 19th\n\tNovember 16th\n\tDecember 7th\n\tJanuary 25th\n\tFebruary 22nd\n\tMarch 8th\n\n\nIt will be a night full of fun, laughter, and tons of family-friendly games! We’ll have games for a wide variety of ages to enjoy together including Magnatiles, Cards Against Humanity Family Edition, Dominoes, Flip 7, Jenga, Tapple, Count Your Chickens!, Hurry Up Chicken Butt, Noodle Knockout, Outfoxed!, Sushi Go, Moose Master, Creature Crash, Find My Behind, and more!\n\nNo advanced registration is required. We hope to see you there!\n",
+    "start_datetime": "2027-02-22T23:30:00+00:00",
+    "end_datetime": "2027-02-23T01:00:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Children's Room"
+    },
+    "categories": [
+      "Adults",
+      " Children's Events",
+      " Seniors",
+      " Teen Events",
+      " Tween Events"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/17673987",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  },
+  {
+    "id": "af8c2aaeef80a0a227fc2ea53ae3d369fe685577c20db426bbe6a3246d8474e3",
+    "source_id": "LibCal-17197-18140972",
+    "source": "bayonne_public_library",
+    "source_name": "Bayonne Public Library",
+    "title": "Kidney Wellness Workshop",
+    "description": "This interactive class, led by certified kidney care educators will provide you with the knowledge to protect your kidney health. Whether you are looking to prevent kidney disease, manage existing conditions, or simply learn more about these vital organs, this class is for you.",
+    "start_datetime": "2027-03-02T15:30:00+00:00",
+    "end_datetime": "2027-03-02T18:30:00+00:00",
+    "timezone": "UTC",
+    "all_day": false,
+    "location": {
+      "name": null,
+      "street_address": null,
+      "city": null,
+      "region": null,
+      "postal_code": null,
+      "country": null,
+      "raw": "Classrooms C&D"
+    },
+    "categories": [
+      "Meeting",
+      " Speaker"
+    ],
+    "url": "https://bayonnelibrary.libcal.com/event/18140972",
+    "source_url": "https://bayonnelibrary.libcal.com/ical_subscribe.php?src=p&cid=17197",
+    "status": null
+  }
+]

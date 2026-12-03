@@ -78,7 +78,8 @@ def _boundary_schema(boundary: Any) -> dict[str, Any]:
     }
 
 
-def _timestamp_key(value: str) -> tuple[datetime, str]:
+def timestamp_key(value: str) -> tuple[datetime, str]:
+    """Return an instant and exact fractional digits for chronological comparisons."""
     instant = datetime.fromisoformat(value).replace(microsecond=0)
     # Compare fractional digits separately to preserve precision beyond microseconds.
     fraction = ""
@@ -130,7 +131,7 @@ class Event(BaseModel):
         else:
             if "T" not in start or (end is not None and "T" not in end):
                 raise ValueError("Timed boundaries must include a time and offset")
-            start_time = _timestamp_key(start)
-            if end is not None and _timestamp_key(end) < start_time:
+            start_time = timestamp_key(start)
+            if end is not None and timestamp_key(end) < start_time:
                 raise ValueError("Timed end must be at or after start")
         return self

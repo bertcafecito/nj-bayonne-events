@@ -14,7 +14,7 @@ source. The MVP has no frontend, API server, or database.
    records with source context and propagates calendar-level failures. It
    resolves recurrence exceptions and cancellations and returns validated
    events for the pipeline.
-3. Pipelines normalize and validate records against the
+3. Snapshot preparation normalizes and validate records against the
    [event contract](data-contract.md), deduplicate by event ID, apply the date
    window, and omit canceled events from public output.
 4. The collection service checks explicit source outcomes, coordinates export,
@@ -23,8 +23,9 @@ source. The MVP has no frontend, API server, or database.
    failure. A successfully parsed calendar with no publishable events can
    produce an empty array. A calendar whose event records all fail parsing or
    validation is a source failure.
-5. Exporters build and validate source and consolidated arrays before replacing
-   public event files. The consolidated array uses validated source snapshots.
+5. The exporter serializes source and consolidated arrays before replacing
+   public event files. Each run supplies validated snapshots for every
+   configured source.
    A failed requested collection leaves the previous event files in place.
 
 ## Event validation
@@ -65,7 +66,8 @@ emits JSON-compatible event dictionaries. It records collection success after
 parsing and serialization, including a valid empty result. Download and HTTP
 failures are logged by the request errback. Parser failures propagate to
 Scrapy's error log. The `python -m bayonne_events.collect` command checks the
-explicit success flag and the crawl finish status for its exit code.
+explicit success flag, crawl finish status, and spider and item errors before
+handing the captured items to snapshot preparation.
 
 ## Scrapy settings
 
@@ -92,13 +94,18 @@ extend that delay. Scrapy logs at INFO level.
 - Stage each file in its destination directory and atomically replace it only
   after successful staging and validation of the requested batch. Atomic
   replacement applies to each file. Readers opening several files during a
-  publication can observe different generations.
+  publication can observe different generations. If a file replacement raises
+  an I/O error, the exporter attempts to restore files already replaced using
+  staged copies. An abrupt process stop can interrupt the batch between
+  replacements. Run one collection per output directory at a time.
 - Publish the library snapshot at
   `data/events/bayonne_public_library.json` and the aggregate at
   `data/events/all.json`. Keep source status, published event count, last
   successful collection time, and schema version in `data/metadata.json`.
   A failed attempt records the failure and retains the prior published count
-  and successful timestamp, if available.
+  and successful timestamp, if available. Identical repeated IDs collapse
+  into one event. Conflicting public records with the same ID fail validation
+  so that input order cannot determine the published record.
 - Use the VS Code Dev Container for local development. Test with offline ICS
   fixtures. Later GitHub Actions workflows will run pull-request checks and
   serialize daily and manual collections with minimal permissions.
@@ -115,7 +122,7 @@ at their current paths. Add planned paths when their owning phase needs them.
 | `bayonne_events/parsers/` | Network-free source decoding and recurrence expansion |
 | `bayonne_events/models/`, `schemas/event.schema.json` | Pydantic model and machine-readable event schema |
 | `bayonne_events/pipelines.py` | Normalization, validation, deduplication, and filtering |
-| `bayonne_events/services/`, `bayonne_events/exporters/` | Collection coordination and JSON publication |
+| `bayonne_events/collect.py`, `bayonne_events/exporters/` | Collection coordination and JSON publication |
 | `tests/`, `tests/fixtures/` | Offline tests and representative source data |
 | `data/events/`, `data/metadata.json` | Generated event snapshots and collection metadata |
 | `.github/workflows/` | CI and scheduled collection |
