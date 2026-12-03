@@ -93,8 +93,11 @@ container. Check that the generated file appears in the host checkout, rebuild
 the container, then confirm the file is still present and remove it.
 
 Run `scrapy list` from the repository root. It should list
-`bayonne_public_library`. Pytest checks project discovery,
-the event contract, and the iCalendar parser without making network requests.
+`bayonne_public_library`. The offline Pytest suite covers project discovery,
+the event contract, calendar parsing, crawl outcomes, and JSON publication
+and rollback. To validate an existing successful snapshot, run
+`python -m bayonne_events.exporters.validate data`. The GitHub Actions section
+below shows how to validate a fresh live collection in a temporary directory.
 Run `pytest tests/test_event.py` for model and schema tests or
 `pytest tests/test_ical.py` for the offline calendar fixtures. See the
 [parser documentation](docs/architecture.md#icalendar-parser) for the
@@ -186,6 +189,6 @@ user's home. If an existing container shows “ChatGPT hit a snag” and the
 - [Architecture](docs/architecture.md) covers the collection flow, repository
   layout, and operational assumptions.
 - [Event data contract](docs/data-contract.md) defines the public JSON records.
-- [Event sources](docs/sources.md) describes the planned Bayonne Public Library
-  integration.
+- [Event sources](docs/sources.md) documents the live Bayonne Public Library
+  feed and its field mappings.
 - [Roadmap](docs/roadmap.md) tracks implementation phases.

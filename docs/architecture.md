@@ -14,9 +14,9 @@ source. The MVP has no frontend, API server, or database.
    records with source context and propagates calendar-level failures. It
    resolves recurrence exceptions and cancellations and returns validated
    events for the pipeline.
-3. Snapshot preparation normalizes and validate records against the
-   [event contract](data-contract.md), deduplicate by event ID, apply the date
-   window, and omit canceled events from public output.
+3. Snapshot preparation normalizes and validates records against the
+   [event contract](data-contract.md), deduplicates by event ID, applies the date
+   window, and omits canceled events from public output.
 4. The collection service checks explicit source outcomes, coordinates export,
    and returns nonzero if a requested source fails. Scrapy's process exit
    status alone is insufficient. An unreadable feed or incomplete crawl is a
@@ -54,10 +54,12 @@ ties.
 
 Malformed records are logged with the source identifier. A malformed
 component can invalidate its UID group because it may override or suppress an
-occurrence. Unrelated groups still parse. An unreadable calendar or a
-calendar with VEVENTs but no usable group raises `CalendarParseError`.
-A calendar with no VEVENTs, only cancellations, or only valid events
-outside the window can return an empty list.
+occurrence. Unrelated groups still parse. When any group is usable,
+the collection can succeed with the remaining records. Check crawl warnings
+when investigating missing events. An unreadable calendar or a calendar with
+VEVENTs but no usable group raises `CalendarParseError`. A calendar with no
+VEVENTs, only cancellations, or only valid events outside the window can
+return an empty list.
 
 ## Library crawl outcome
 
