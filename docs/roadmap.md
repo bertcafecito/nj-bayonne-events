@@ -103,6 +103,24 @@ GitHub-hosted execution is pending after the workflows reach the repository.
 
 ## Phase 8: MVP Engineering Review
 
-- [ ] Run the complete test and quality suite.
-- [ ] Review data contract, source assumptions, operational behavior, and
+- [x] Run the complete test and quality suite.
+- [x] Review data contract, source assumptions, operational behavior, and
       documentation.
+
+On December 3, 2026, the existing Dev Container ran as UID 1000 with
+Python 3.12.11, Scrapy 2.20.0, and an editable install in the writable
+workspace. Scrapy discovered `bayonne_public_library`. All 53 offline
+tests passed, both Ruff checks passed, and Actionlint 1.7.11 accepted both
+workflows. The snapshot validator accepted the checked-in data and a fresh
+live collection of 119 events written to a temporary directory.
+
+The review confirmed the version 1 contract, the LibCal mappings, and the
+distinction between a valid empty collection and a failed crawl. Local
+replacement is atomic per file. Use one collector per output directory,
+and account for possible mixed generations when reading across files
+during publication. See the [operational assumptions](architecture.md#operational-assumptions).
+
+GitHub-hosted workflow verification remains open under Phase 7. The
+remote-access check from the container failed with SSH
+`Permission denied (publickey)`. Fresh rebuild and mount-persistence
+verification were outside this review of the running container.
