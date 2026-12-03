@@ -93,9 +93,9 @@ container. Check that the generated file appears in the host checkout, rebuild
 the container, then confirm the file is still present and remove it.
 
 Run `scrapy list` from the repository root. It should list
-`bayonne_public_library`. The offline Pytest suite covers project discovery,
-the event contract, calendar parsing, crawl outcomes, and JSON publication
-and rollback. To validate an existing successful snapshot, run
+`bayonne_board_of_education` and `bayonne_public_library`. The offline Pytest
+suite covers project discovery, the event contract, calendar parsing, crawl
+outcomes, JSON publication, and rollback. To validate an existing successful snapshot, run
 `python -m bayonne_events.exporters.validate data`. The GitHub Actions section
 below shows how to validate a fresh live collection in a temporary directory.
 Run `pytest tests/test_event.py` for model and schema tests or
@@ -103,12 +103,15 @@ Run `pytest tests/test_event.py` for model and schema tests or
 [parser documentation](docs/architecture.md#icalendar-parser) for the
 Python entry point and window arguments.
 
-## Collect Bayonne Public Library events
+## Collect Bayonne events
 
 Run from the repository root inside the Dev Container.
 
 ```sh
 scrapy crawl bayonne_public_library
+scrapy crawl bayonne_board_of_education
+python -m bayonne_events.collect --source bayonne_board_of_education
+python -m bayonne_events.collect --source bayonne_public_library
 python -m bayonne_events.collect
 ```
 
@@ -119,29 +122,35 @@ exclusive end dates, pass `-a window_start=YYYY-MM-DD -a window_end=YYYY-MM-DD`
 to Scrapy or `--window-start YYYY-MM-DD --window-end YYYY-MM-DD` to the Python
 command. An omitted end defaults to 90 days after the selected start.
 
-The Scrapy command emits standardized items. The Python command writes the
-library snapshot and consolidated event array to
-`data/events/bayonne_public_library.json` and `data/events/all.json`, and
-records source status, event count, and the last successful collection time in
-`data/metadata.json`. Use `--data-dir PATH` to choose another output directory.
+The Scrapy commands emit standardized items. The Python command defaults to
+both sources. Use `--source` to select a source or repeat it to select several.
+The command writes refreshed source arrays to
+`data/events/bayonne_board_of_education.json` and
+`data/events/bayonne_public_library.json` and combines validated snapshots in
+`data/events/all.json`. A single-source refresh carries forward any previously
+published snapshot for the other source. Use `--data-dir PATH` to isolate a
+run's output. The command records source status, event count, and the last
+successful collection time in `data/metadata.json`.
 
-A successful empty collection writes empty arrays. A failed collection
-returns nonzero and preserves the last successful event files, count, and
-timestamp while recording the failure in metadata. See the
+A successful empty collection writes an empty array for that source. If any
+requested source fails, the command returns nonzero and preserves the last
+successful event files, counts, and timestamps while recording the failure in
+metadata. See the
 [publication contract](docs/data-contract.md#publication) for the output
 format.
 
 ## GitHub Actions
 
 **Pull request checks** runs Ruff linting, the Ruff format check, and offline
-Pytest on Python 3.12. **Collect library events** runs on the default branch
-daily at 11:23 UTC. To trigger it manually, open **Actions → Collect library
+Pytest on Python 3.12. **Collect Bayonne events** runs on the default branch
+daily at 11:23 UTC. To trigger it manually, open **Actions → Collect Bayonne
 events → Run workflow** and select the default branch. Scheduled and manual runs
 share one concurrency group. An active run finishes before another starts.
 GitHub may replace an older pending run when a new one enters the group.
 
-The workflow collects into a temporary runner directory and validates the two
-event arrays and metadata. To run those same steps in the Dev Container:
+The workflow collects both sources into a temporary runner directory and
+validates the source arrays, consolidated array, and metadata. To run those
+same steps in the Dev Container:
 
 ```sh
 snapshot_dir=$(mktemp -d)
@@ -189,6 +198,6 @@ user's home. If an existing container shows “ChatGPT hit a snag” and the
 - [Architecture](docs/architecture.md) covers the collection flow, repository
   layout, and operational assumptions.
 - [Event data contract](docs/data-contract.md) defines the public JSON records.
-- [Event sources](docs/sources.md) documents the live Bayonne Public Library
-  feed and its field mappings.
+- [Event sources](docs/sources.md) documents the live library and district
+  feeds and their field mappings.
 - [Roadmap](docs/roadmap.md) tracks implementation phases.

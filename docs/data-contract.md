@@ -92,4 +92,8 @@ their original date-only representation. Canceled events are excluded.
 
 A failed attempt retains the last successful count and timestamp. Both
 values are null if the source has never published successfully. A successful
-empty collection has a count of zero and publishes an empty array.
+empty collection has a count of zero and publishes an empty source array.
+The consolidated array combines validated snapshots across sources. A
+single-source refresh keeps the other sources' last successful events. If a
+requested crawl fails, the whole batch leaves the previous event arrays in
+place and records the failed source in metadata.

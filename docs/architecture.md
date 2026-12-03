@@ -1,8 +1,9 @@
 # Architecture
 
 The MVP collects public Bayonne community events in a single Scrapy project and
-exports application-independent JSON. Bayonne Public Library is the first
-source. The MVP has no frontend, API server, or database.
+exports application-independent JSON. The configured sources are Bayonne
+Public Library and Bayonne Board of Education. The MVP has no frontend,
+API server, or database.
 
 ## Collection and publication
 
@@ -23,10 +24,10 @@ source. The MVP has no frontend, API server, or database.
    failure. A successfully parsed calendar with no publishable events can
    produce an empty array. A calendar whose event records all fail parsing or
    validation is a source failure.
-5. The exporter serializes source and consolidated arrays before replacing
-   public event files. Each run supplies validated snapshots for every
-   configured source.
-   A failed requested collection leaves the previous event files in place.
+5. The exporter serializes requested source snapshots and the consolidated
+   array before replacing event files. A single-source refresh checks and
+   reuses other sources' last successful snapshots. A failed crawl prevents
+   publication of the entire requested batch.
 
 ## Event validation
 
@@ -61,10 +62,10 @@ VEVENTs but no usable group raises `CalendarParseError`. A calendar with no
 VEVENTs, only cancellations, or only valid events outside the window can
 return an empty list.
 
-## Library crawl outcome
+## Calendar crawl outcomes
 
-The library spider passes the feed response bytes to the shared parser and
-emits JSON-compatible event dictionaries. It records collection success after
+Both spiders use a shared iCalendar spider to pass feed bytes to the parser
+and emit JSON-compatible event dictionaries. It records collection success after
 parsing and serialization, including a valid empty result. Download and HTTP
 failures are logged by the request errback. Parser failures propagate to
 Scrapy's error log. The `python -m bayonne_events.collect` command checks the
@@ -91,7 +92,7 @@ extend that delay. Scrapy logs at INFO level.
   a known end, include them if the start falls within the window.
 - Write indented UTF-8 JSON. Sort by start instant with event ID as the stable
   tie-breaker. For sorting and filtering, interpret date-only boundaries at
-  midnight in `America/New_York` for the library feed. Use these boundaries
+  midnight in `America/New_York`. Use these boundaries
   only for sorting and filtering. The JSON retains calendar dates.
 - Stage each file in its destination directory and atomically replace it only
   after successful staging and validation of the requested batch. Atomic
@@ -100,8 +101,8 @@ extend that delay. Scrapy logs at INFO level.
   an I/O error, the exporter attempts to restore files already replaced using
   staged copies. An abrupt process stop can interrupt the batch between
   replacements. Run one collection per output directory at a time.
-- Publish the library snapshot at
-  `data/events/bayonne_public_library.json` and the aggregate at
+- Publish source snapshots at `data/events/bayonne_public_library.json` and
+  `data/events/bayonne_board_of_education.json`, and the aggregate at
   `data/events/all.json`. Keep source status, published event count, last
   successful collection time, and schema version in `data/metadata.json`.
   A failed attempt records the failure and retains the prior published count

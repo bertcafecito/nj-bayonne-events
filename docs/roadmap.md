@@ -126,14 +126,21 @@ verification were outside this review of the running container.
 
 ## Phase 9: Bayonne Board of Education iCalendar Source
 
-- [ ] Retrieve the [district iCalendar feed](sources.md#bayonne-board-of-education)
+- [x] Retrieve the [district iCalendar feed](sources.md#bayonne-board-of-education)
       in the Dev Container, verify crawl access, and document observed field
       mappings, timezone behavior, and any source-specific quirks.
-- [ ] Add the `bayonne_board_of_education` spider using the shared iCalendar
+- [x] Add the `bayonne_board_of_education` spider using the shared iCalendar
       parser and the existing event contract.
-- [ ] Register the source for collection and validation, and include its source
+- [x] Register the source for collection and validation, and include its source
       snapshot in the consolidated feed and collection metadata.
-- [ ] Add offline fixture tests for the feed mappings and verify two-source
+- [x] Add offline fixture tests for the feed mappings and verify two-source
       publication, including preservation of successful snapshots on failure.
-- [ ] Validate a live collection in the Dev Container and document how to
+- [x] Validate a live collection in the Dev Container and document how to
       collect the district feed on its own and alongside the library feed.
+
+On December 3, 2026, Scrapy retrieved the district subscription with robots
+checks enabled. The live district-only run published 16 events to a temporary
+directory. The combined run published 135 events, with 16 from the district
+and 119 from the library. Both outputs passed snapshot validation. Scrapy
+discovered both spiders, all 54 offline tests passed, and both Ruff checks
+passed in the Dev Container. See the [collection commands](../README.md#collect-bayonne-events).

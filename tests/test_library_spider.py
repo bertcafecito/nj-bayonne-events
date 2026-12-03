@@ -77,6 +77,8 @@ def test_collection_exit_status(status, body, robots, exit_code, log_message, tm
                     "collect.BayonnePublicLibrarySpider.feed_url = sys.argv.pop(1);"
                     "raise SystemExit(collect.main())",
                     f"http://127.0.0.1:{server.server_port}/calendar",
+                    "--source",
+                    source,
                     "--data-dir",
                     str(tmp_path),
                     "--window-start",

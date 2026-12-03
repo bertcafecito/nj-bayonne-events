@@ -40,21 +40,39 @@ event URLs supplied by the feed. A library event may take place elsewhere, so
 an absent `LOCATION` produces a null location.
 
 Run `scrapy crawl bayonne_public_library` in the Dev Container. See
-[collection commands and window options](../README.md#collect-bayonne-public-library-events)
+[collection commands and window options](../README.md#collect-bayonne-events)
 for a failure-aware entry point and date overrides.
 
 ## Bayonne Board of Education
 
 | Property | Value |
 | --- | --- |
-| Planned source and spider identifier | `bayonne_board_of_education` |
+| Source and spider identifier | `bayonne_board_of_education` |
 | Source name | Bayonne Board of Education |
 | Format | iCalendar (ICS) |
 | Subscription URL | [District calendar feed](https://www.bboed.org/cf_calendar/feed.cfm?type=ical&feedID=E3C0D58EC5E44405AD6A31D2556243CD) |
 | Implementation | [Phase 9](roadmap.md#phase-9-bayonne-board-of-education-icalendar-source) |
 
-Phase 9 will confirm the live feed mappings before integrating the source
-with the [shared iCalendar parser](architecture.md#icalendar-parser).
+On December 3, 2026, Scrapy retrieved the public Finalsite feed in the Dev
+Container with robots checks enabled. It contained 24 events, including board
+meetings, school closures, and abbreviated sessions. The default 90-day
+window returned 16 events. The calendar-level `X-WR-CALNAME` was
+`Assessment Calendar - Comm Schools`. The configured source name stays
+Bayonne Board of Education, and the calendar-level label supplies no event
+categories.
+
+| iCalendar property | Live observation and parser mapping |
+| --- | --- |
+| `UID`, `SUMMARY` | Present on each event. Map to `source_id` and `title`. Stable IDs also include the source identifier. |
+| Timed `DTSTART`, `DTEND` | The two timed meetings supplied floating times without a TZID or UTC suffix. The parser interprets them in `America/New_York` and serializes the applicable offset. |
+| Date-only `DTSTART` | The other events were all-day and omitted `DTEND` and `DURATION`. The parser keeps the start as a date and applies iCalendar's one-day default, with the next date as the exclusive end. |
+| `DESCRIPTION`, `LOCATION` | The meetings supplied multiline descriptions and a free-form room name. The parser preserves the description and `location.raw`. Empty descriptions and absent locations become null. |
+| `CATEGORIES`, `URL`, `STATUS` | Absent in the capture. Events have an empty categories array and null URL and status. `source_url` remains the subscription URL. |
+| `DTSTAMP`, `PRIORITY` | Feed bookkeeping outside the event contract. |
+| Recurrence properties | No recurrence rules or exceptions appeared in the capture. The shared parser supplies recurrence handling. |
+
+See the district-only and combined commands in the
+[collection instructions](../README.md#collect-bayonne-events).
 
 ## Candidate sources
 
