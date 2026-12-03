@@ -4,10 +4,8 @@
 community events in Bayonne, New Jersey, normalizes them into a shared event
 contract, and publishes deterministic application-independent JSON.
 
-**Phase 1 (Project Planning and Documentation)** defines the MVP architecture,
-event contract, and initial source plan. The repository currently provides
-the development environment and design documentation. Scrapy project
-initialization is scheduled for Phase 2.
+**Phase 2 (Scrapy Project Initialization)** adds the Scrapy project settings
+and an offline smoke test. The first source spider is planned for Phase 5.
 
 ## Prerequisites
 
@@ -82,7 +80,8 @@ python --version
 id -u
 python -m pip list --editable
 scrapy version
-pytest --version
+scrapy list
+pytest
 ruff check .
 ruff format --check .
 ```
@@ -93,12 +92,13 @@ persistence, run `mktemp .phase0-workspace.XXXXXX` from the repository root in t
 container. Check that the generated file appears in the host checkout, rebuild
 the container, then confirm the file is still present and remove it.
 
-Once the Scrapy project and tests are added in Phase 2, also run `scrapy list`
-and `pytest`.
+Run `scrapy list` from the repository root. It should exit successfully with
+no output until a spider is registered. Pytest checks project discovery
+without making network requests.
 
 ## Debugging and testing
 
-- Once tests exist, open **Run and Debug** in the container window and select
+- Open **Run and Debug** in the container window and select
   **Python: Pytest** to launch the test suite with the debugger.
 - Pytest discovery is configured for the `tests/` directory.
 - Ruff is configured as the Python formatter, with formatting on save.

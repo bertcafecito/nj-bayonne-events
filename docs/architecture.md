@@ -27,6 +27,14 @@ source. The MVP has no frontend, API server, or database.
    public event files. The consolidated array uses validated source snapshots.
    A failed requested collection leaves the previous event files in place.
 
+## Scrapy settings
+
+`scrapy.cfg` loads `bayonne_events.settings`. Scrapy discovers spiders in
+`bayonne_events.spiders`. Project defaults honor robots.txt and limit each
+domain to one concurrent request, with a randomized delay averaging one
+second. Requests time out after 30 seconds and Scrapy retries eligible
+failures up to two times. Scrapy logs at INFO level.
+
 ## Operational assumptions
 
 - Use `America/New_York` to resolve floating times and to define the

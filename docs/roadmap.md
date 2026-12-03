@@ -37,10 +37,13 @@ provisional library mappings are Phase 5 deliverables.
 
 ## Phase 2: Scrapy Project Initialization
 
-- [ ] Initialize the Scrapy project structure.
-- [ ] Configure Scrapy settings and logging.
-- [ ] Add a deterministic offline test baseline.
-- [ ] Validate `scrapy list`.
+- [x] Initialize the Scrapy project structure.
+- [x] Configure Scrapy settings and logging.
+- [x] Add a deterministic offline test baseline.
+- [x] Validate `scrapy list`.
+
+In the Dev Container, `scrapy list` exited successfully with no registered
+spiders. The offline Pytest smoke test and both Ruff checks passed.
 
 ## Phase 3: Standardized Event Model
 
