@@ -11,31 +11,37 @@
 | Implementation | Phase 5 |
 
 The [shared iCalendar parser](architecture.md#icalendar-parser) implements
-the format-level mapping below. Phase 5 will inspect the live subscription
-with Scrapy, confirm which properties and timezone forms the feed supplies,
-and update the mapping before implementing the spider.
+the format-level mapping below. The spider requests the feed with
+`Accept: text/calendar` and identifies itself as `nj-bayonne-events` in its
+`User-Agent`.
 
-| iCalendar property | Parser mapping |
+The live feed inspected on December 3, 2026 returned 289 VEVENT records
+and declared `METHOD:PUBLISH` and `X-WR-TIMEZONE:America/New_York`. It
+supplied UTC timestamps for 286 records and date-only start and end values
+for three all-day records. Parsing the capture with the default 90-day
+window returned 119 events with distinct IDs.
+
+| iCalendar property | Live observation and parser mapping |
 | --- | --- |
-| `UID` | `source_id` and input to deterministic event identity |
-| `SUMMARY` | `title` |
-| `DESCRIPTION` | `description` |
-| `DTSTART` | `start_datetime`, with the value type and zone determining `all_day` and `timezone` |
-| `DTEND` or `DURATION` | Exclusive `end_datetime` |
-| `LOCATION` | `location.raw` and structured fields remain null for free-form text |
-| `CATEGORIES` | All source category labels in `categories` |
-| `URL` | `url` |
-| `STATUS` | `status`, normalized to lowercase |
-| `RRULE`, `RDATE`, `EXDATE`, `RECURRENCE-ID` | Bounded expansion, additional and excluded dates, and occurrence exceptions |
+| `UID` | Present on every record. Maps to `source_id` and contributes to the stable event ID. |
+| `SUMMARY` | Present on every record. Maps to `title`. |
+| `DESCRIPTION` | Present on every record, with six blank values. Maps to `description`, with null for blank values. |
+| `DTSTART`, `DTEND` | Present on every record. UTC values retain UTC. Date-only values remain dates, use `America/New_York` for the event timezone, and set `all_day`. The end is exclusive. |
+| `LOCATION` | Present on every record. Free-form text maps to `location.raw`. Structured fields remain null. |
+| `CATEGORIES` | Present on every record, with one to seven labels each. Every label maps to `categories`. |
+| `URL` | Present as HTTPS on every record. Maps to `url`. |
+| `STATUS` | Absent in the capture, so `status` is null. The parser normalizes supplied values to lowercase. |
+| `DURATION`, `RRULE`, `RDATE`, `EXDATE`, `RECURRENCE-ID` | Absent in the capture. Offline fixtures cover the parser's duration and recurrence handling. |
+| `DTSTAMP`, `ORGANIZER` | Present on every record. These properties are outside the event contract and are omitted from output. |
 
 Set `source` and `source_name` from spider configuration and `source_url` from
 the subscription URL. Honor series and occurrence cancellations and preserve
 event URLs supplied by the feed. A library event may take place elsewhere, so
 an absent `LOCATION` produces a null location.
 
-The planned in-container spider command is
-`scrapy crawl bayonne_public_library`. The publication entry point will be
-documented when aggregation is implemented.
+Run `scrapy crawl bayonne_public_library` in the Dev Container. See
+[collection commands and window options](../README.md#collect-bayonne-public-library-events)
+for a failure-aware entry point and date overrides.
 
 ## Candidate sources
 

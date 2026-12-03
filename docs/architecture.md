@@ -58,18 +58,29 @@ calendar with VEVENTs but no usable group raises `CalendarParseError`.
 A calendar with no VEVENTs, only cancellations, or only valid events
 outside the window can return an empty list.
 
+## Library crawl outcome
+
+The library spider passes the feed response bytes to the shared parser and
+emits JSON-compatible event dictionaries. It records collection success after
+parsing and serialization, including a valid empty result. Download and HTTP
+failures are logged by the request errback. Parser failures propagate to
+Scrapy's error log. The `python -m bayonne_events.collect` command checks the
+explicit success flag and the crawl finish status for its exit code.
+
 ## Scrapy settings
 
 `scrapy.cfg` loads `bayonne_events.settings`. Scrapy discovers spiders in
 `bayonne_events.spiders`. Project defaults honor robots.txt and limit each
 domain to one concurrent request, with a randomized delay averaging one
 second. Requests time out after 30 seconds and Scrapy retries eligible
-failures up to two times. Scrapy logs at INFO level.
+failures up to two times. The first retry waits at least one second and the
+second waits at least two seconds. A valid HTTP `Retry-After` header can
+extend that delay. Scrapy logs at INFO level.
 
 ## Operational assumptions
 
 - Use `America/New_York` to resolve floating times and to define the
-  collection window. The planned default includes today's local date and
+  collection window. The default includes today's local date and
   the following 89 calendar dates. Resolve the start and exclusive end at
   local midnight once per run and allow the bounds to be configured. Include
   events that overlap the window. For zero-duration events and events without

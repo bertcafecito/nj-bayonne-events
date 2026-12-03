@@ -16,3 +16,4 @@ def test_scrapy_lists_spiders() -> None:
 
     assert result.returncode == 0, result.stderr
     assert not result.stderr
+    assert result.stdout.splitlines() == ["bayonne_public_library"]

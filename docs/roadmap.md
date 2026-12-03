@@ -67,9 +67,15 @@ unusable calendar. See [parser usage and failure handling](architecture.md#icale
 
 ## Phase 5: Bayonne Public Library Spider
 
-- [ ] Inspect the live iCalendar feed and document mappings.
-- [ ] Implement the `bayonne_public_library` spider.
-- [ ] Validate collection in the container.
+- [x] Inspect the live iCalendar feed and document mappings.
+- [x] Implement the `bayonne_public_library` spider.
+- [x] Validate live collection in the container.
+
+Offline Dev Container tests cover successful, empty, malformed, failed HTTP,
+and robots-blocked collections. On December 3, 2026, the live crawl returned
+HTTP 200 and emitted 119 events with retries disabled. A separate inspection
+of the raw feed confirmed the [source mappings](sources.md#bayonne-public-library)
+and reproduced 119 distinct events in the default window.
 
 ## Phase 6: JSON Export and Aggregation
 

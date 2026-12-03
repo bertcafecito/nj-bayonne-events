@@ -10,3 +10,8 @@ DOWNLOAD_TIMEOUT = 30
 RETRY_TIMES = 2
 
 LOG_LEVEL = "INFO"
+
+DOWNLOADER_MIDDLEWARES = {
+    "scrapy.downloadermiddlewares.retry.RetryMiddleware": None,
+    "bayonne_events.middlewares.BackoffRetryMiddleware": 550,
+}

@@ -4,9 +4,8 @@
 community events in Bayonne, New Jersey, normalizes them into a shared event
 contract, and publishes deterministic application-independent JSON.
 
-**Phase 3 (Standardized Event Model)** provides the Pydantic event model,
-stable ID helper, and public [JSON Schema](schemas/event.schema.json).
-The first source spider is planned for Phase 5.
+The Bayonne Public Library spider collects LibCal events using the shared
+Pydantic model and [JSON Schema](schemas/event.schema.json).
 
 ## Prerequisites
 
@@ -93,13 +92,32 @@ persistence, run `mktemp .phase0-workspace.XXXXXX` from the repository root in t
 container. Check that the generated file appears in the host checkout, rebuild
 the container, then confirm the file is still present and remove it.
 
-Run `scrapy list` from the repository root. It should exit successfully with
-no output until a spider is registered. Pytest checks project discovery,
+Run `scrapy list` from the repository root. It should list
+`bayonne_public_library`. Pytest checks project discovery,
 the event contract, and the iCalendar parser without making network requests.
 Run `pytest tests/test_event.py` for model and schema tests or
 `pytest tests/test_ical.py` for the offline calendar fixtures. See the
 [parser documentation](docs/architecture.md#icalendar-parser) for the
 Python entry point and window arguments.
+
+## Collect Bayonne Public Library events
+
+Run from the repository root inside the Dev Container.
+
+```sh
+scrapy crawl bayonne_public_library
+python -m bayonne_events.collect
+```
+
+Use the Python command in scripts that need a nonzero exit status on collection
+failure. A valid empty calendar succeeds. Both commands default to a 90-day
+window beginning today in `America/New_York`. To set inclusive start and
+exclusive end dates, pass `-a window_start=YYYY-MM-DD -a window_end=YYYY-MM-DD`
+to Scrapy or `--window-start YYYY-MM-DD --window-end YYYY-MM-DD` to the Python
+command. An omitted end defaults to 90 days after the selected start.
+
+The spider emits standardized Scrapy items. Phase 6 covers publication of
+the source snapshot, consolidated JSON, and metadata.
 
 ## Debugging and testing
 
