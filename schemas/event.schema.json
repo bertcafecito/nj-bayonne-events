@@ -1,0 +1,295 @@
+{
+  "$defs": {
+    "Location": {
+      "additionalProperties": false,
+      "description": "Venue and address fields supplied by a source.",
+      "properties": {
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name"
+        },
+        "street_address": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Street Address"
+        },
+        "city": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "City"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Region"
+        },
+        "postal_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Postal Code"
+        },
+        "country": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Country"
+        },
+        "raw": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw"
+        }
+      },
+      "required": [
+        "name",
+        "street_address",
+        "city",
+        "region",
+        "postal_code",
+        "country",
+        "raw"
+      ],
+      "title": "Location",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One source event or recurring occurrence in its public JSON shape.",
+  "else": {
+    "properties": {
+      "start_datetime": {
+        "format": "date-time",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])$",
+        "type": "string"
+      },
+      "end_datetime": {
+        "anyOf": [
+          {
+            "format": "date-time",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])$",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "all_day": {
+        "const": true
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "pattern": "\\S",
+      "title": "Id",
+      "type": "string"
+    },
+    "source_id": {
+      "pattern": "\\S",
+      "title": "Source Id",
+      "type": "string"
+    },
+    "source": {
+      "pattern": "\\S",
+      "title": "Source",
+      "type": "string"
+    },
+    "source_name": {
+      "pattern": "\\S",
+      "title": "Source Name",
+      "type": "string"
+    },
+    "title": {
+      "pattern": "\\S",
+      "title": "Title",
+      "type": "string"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Description"
+    },
+    "start_datetime": {
+      "anyOf": [
+        {
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "type": "string"
+        },
+        {
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])$",
+          "type": "string"
+        }
+      ],
+      "title": "Start Datetime"
+    },
+    "end_datetime": {
+      "anyOf": [
+        {
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "type": "string"
+        },
+        {
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "End Datetime"
+    },
+    "timezone": {
+      "pattern": "\\S",
+      "title": "Timezone",
+      "type": "string"
+    },
+    "all_day": {
+      "title": "All Day",
+      "type": "boolean"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Location"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "categories": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Categories",
+      "type": "array"
+    },
+    "url": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Url"
+    },
+    "source_url": {
+      "format": "uri",
+      "title": "Source Url",
+      "type": "string"
+    },
+    "status": {
+      "anyOf": [
+        {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Status"
+    }
+  },
+  "required": [
+    "id",
+    "source_id",
+    "source",
+    "source_name",
+    "title",
+    "description",
+    "start_datetime",
+    "end_datetime",
+    "timezone",
+    "all_day",
+    "location",
+    "categories",
+    "url",
+    "source_url",
+    "status"
+  ],
+  "then": {
+    "properties": {
+      "start_datetime": {
+        "format": "date",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+        "type": "string"
+      },
+      "end_datetime": {
+        "anyOf": [
+          {
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    }
+  },
+  "title": "Event",
+  "type": "object"
+}

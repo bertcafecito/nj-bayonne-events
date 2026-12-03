@@ -31,9 +31,8 @@ reopening in VS Code.
 - [x] Add [source documentation](sources.md).
 - [x] Finalize the [repository layout and operational assumptions](architecture.md#operational-assumptions).
 
-Phase 1 establishes the documentation baseline. The machine-readable schema
-is a Phase 3 deliverable. Live feed inspection and confirmation of the
-provisional library mappings are Phase 5 deliverables.
+Phase 1 establishes the documentation baseline. Live feed inspection and
+confirmation of the provisional library mappings are Phase 5 deliverables.
 
 ## Phase 2: Scrapy Project Initialization
 
@@ -47,9 +46,13 @@ spiders. The offline Pytest smoke test and both Ruff checks passed.
 
 ## Phase 3: Standardized Event Model
 
-- [ ] Implement the Pydantic event contract.
-- [ ] Add machine-readable JSON schema.
-- [ ] Add model validation tests.
+- [x] Implement the Pydantic event contract.
+- [x] Add machine-readable JSON schema.
+- [x] Add model validation tests.
+
+The offline Dev Container suite passed, including model validation,
+recurrence identity, JSON round trips, and schema consistency. Both Ruff
+checks passed.
 
 ## Phase 4: Reusable iCalendar Parser
 

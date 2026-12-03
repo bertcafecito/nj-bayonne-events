@@ -27,6 +27,14 @@ source. The MVP has no frontend, API server, or database.
    public event files. The consolidated array uses validated source snapshots.
    A failed requested collection leaves the previous event files in place.
 
+## Event validation
+
+Use the shared Pydantic `Event` model for standardized records and
+`Event.model_json_schema()` to generate the checked-in per-event schema.
+Source parsers resolve local times and supply the original recurrence
+identity to the shared ID helper. The model validates the resulting JSON
+shape and event boundaries.
+
 ## Scrapy settings
 
 `scrapy.cfg` loads `bayonne_events.settings`. Scrapy discovers spiders in

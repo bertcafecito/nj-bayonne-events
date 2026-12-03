@@ -2,8 +2,8 @@
 
 Each event is a JSON object with all keys below. Nullable values use JSON
 `null` when unavailable. Event files contain arrays of these objects. The
-Pydantic model and `schemas/event.schema.json` will implement this contract in
-Phase 3. Breaking changes require approval.
+Pydantic `Event` model and [JSON Schema](../schemas/event.schema.json)
+implement this contract. Breaking changes require approval.
 
 | Field | Type | Meaning |
 | --- | --- | --- |
@@ -29,13 +29,30 @@ location when the source supplies none. Preserve source text in `raw` when
 it cannot be reliably structured. Populate address fields only from source
 evidence.
 
+## Validation and serialization
+
+Use `Event.model_validate(record)` for Python mappings or
+`Event.model_validate_json(payload)` for JSON. Serialize with
+`event.model_dump(mode="json")` or `event.model_dump_json()`. Supply all
+keys, including nullable fields, and use strings for timestamps and dates.
+Validation preserves the supplied date, offset, URL, category labels, and
+source text.
+
+The Draft 2020-12 schema describes the per-event JSON object and selects the
+boundary formats using `all_day`. Enable format checking in JSON Schema
+validators to check dates, timestamps, and absolute URIs. The Pydantic
+model also checks chronological order. A timed end may equal the start.
+A supplied all-day end must be later than the start.
+
 ## Time and identity
 
 - Timed values use ISO 8601 timestamps with an explicit UTC offset or `Z`.
   Resolve floating times in `America/New_York` and apply the offset in effect
   at each occurrence. Preserve the source timezone identifier even if the
   calendar defines it locally. Reject a timed record if its supplied zone
-  cannot be resolved.
+  cannot be resolved. The source parser resolves zones and supplies
+  offset-bearing timestamps. The event model preserves the timezone label,
+  including source-defined identifiers.
 - All-day values use ISO 8601 calendar dates (`YYYY-MM-DD`). Preserve the
   original date boundaries without UTC conversion. For example, an event on
   December 3 alone has a start of `2026-12-03` and an exclusive end of
@@ -44,10 +61,12 @@ evidence.
   event with neither property, use the start as the end. When no end is given
   or defined by the source format, use `null`.
   [RFC 5545, Section 3.6.1](https://www.rfc-editor.org/rfc/rfc5545#section-3.6.1)
-- Derive IDs from the source identifier, original record ID, and, for
+- Use `bayonne_events.models.event_id` to derive IDs from the source
+  identifier, original record ID, and, for
   recurrence, the original scheduled occurrence. Represent timed occurrence
   identities canonically as UTC instants and date identities as calendar
-  dates. A moved exception retains the identity from its original
+  dates. The helper hashes these inputs as a JSON array with SHA-256 and
+  returns a lowercase hexadecimal string. A moved exception retains the identity from its original
   `RECURRENCE-ID`. Title, location, and other content changes do not affect IDs.
 - Apply cancellation and recurrence exceptions before validating publishable
   events. A cancelled occurrence can suppress its original occurrence using

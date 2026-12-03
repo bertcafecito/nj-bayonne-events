@@ -4,8 +4,9 @@
 community events in Bayonne, New Jersey, normalizes them into a shared event
 contract, and publishes deterministic application-independent JSON.
 
-**Phase 2 (Scrapy Project Initialization)** adds the Scrapy project settings
-and an offline smoke test. The first source spider is planned for Phase 5.
+**Phase 3 (Standardized Event Model)** provides the Pydantic event model,
+stable ID helper, and public [JSON Schema](schemas/event.schema.json).
+The first source spider is planned for Phase 5.
 
 ## Prerequisites
 
@@ -94,7 +95,8 @@ the container, then confirm the file is still present and remove it.
 
 Run `scrapy list` from the repository root. It should exit successfully with
 no output until a spider is registered. Pytest checks project discovery
-without making network requests.
+and the event contract without making network requests. Run
+`pytest tests/test_event.py` for the model and schema tests.
 
 ## Debugging and testing
 
