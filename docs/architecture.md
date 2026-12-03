@@ -107,8 +107,14 @@ extend that delay. Scrapy logs at INFO level.
   into one event. Conflicting public records with the same ID fail validation
   so that input order cannot determine the published record.
 - Use the VS Code Dev Container for local development. Test with offline ICS
-  fixtures. Later GitHub Actions workflows will run pull-request checks and
-  serialize daily and manual collections with minimal permissions.
+  fixtures. GitHub Actions runs pull-request quality checks and serializes
+  scheduled and manual collection on the default branch.
+- The collection job writes to a fresh runner directory. Its validation step
+  reads the serialized files, checks the event contract, verifies ordering and
+  unique IDs, and checks aggregate and metadata consistency. Optional artifact
+  retention runs only after collection and validation succeed. Each artifact
+  belongs to one run attempt, so a failure cannot overwrite an earlier
+  snapshot. See [GitHub Actions operation](../README.md#github-actions).
 
 ## Repository layout
 

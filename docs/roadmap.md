@@ -90,9 +90,16 @@ both output arrays and recorded the successful run in metadata. The
 
 ## Phase 7: GitHub Actions Automation
 
-- [ ] Add pull-request linting, formatting, and tests.
-- [ ] Add guarded daily and manual collection workflows.
-- [ ] Prevent overlapping runs and preserve successful output.
+- [x] Add pull-request linting, formatting, and tests.
+- [x] Add guarded daily and manual collection workflows.
+- [x] Prevent overlapping runs and preserve successful output.
+- [ ] Verify pull-request checks and a manual default-branch run on GitHub.
+
+Both workflow definitions passed Actionlint. In the Dev Container, both Ruff
+checks and all 53 offline tests passed. A live collection into an isolated
+directory produced 119 events and passed the workflow's JSON validator.
+GitHub-hosted execution is pending after the workflows reach the repository.
+[Artifact retention](../README.md#github-actions) defaults to off.
 
 ## Phase 8: MVP Engineering Review
 

@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from bayonne_events.exporters.json import publish
+from bayonne_events.exporters.validate import validate_snapshot
 from bayonne_events.parsers.ical import parse_icalendar
 from bayonne_events.pipelines import prepare_snapshot
 
@@ -87,3 +88,33 @@ def test_replace_failure_restores_previous_generation(records, tmp_path, monkeyp
         publish(tmp_path, {SOURCE: []})
     assert {path: path.read_bytes() for path in tmp_path.rglob("*.json")} == original
     assert not list(tmp_path.rglob("*.tmp"))
+
+
+@pytest.mark.parametrize("empty", [False, True])
+def test_validate_successful_snapshot(records, tmp_path, empty):
+    publish(tmp_path, {SOURCE: [] if empty else prepare(records)})
+    validate_snapshot(tmp_path)
+
+
+@pytest.mark.parametrize(
+    ("filename", "contents", "error"),
+    [
+        ("events/all.json", "[]", "Aggregate JSON differs"),
+        ("metadata.json", "{}", "sources"),
+    ],
+)
+def test_validate_rejects_inconsistent_snapshot(
+    records, tmp_path, filename, contents, error
+):
+    publish(tmp_path, {SOURCE: prepare(records)})
+    (tmp_path / filename).write_text(contents, encoding="utf-8")
+    with pytest.raises((ValueError, KeyError), match=error):
+        validate_snapshot(tmp_path)
+
+
+def test_validate_rejects_invalid_event(tmp_path):
+    publish(tmp_path, {SOURCE: []})
+    for filename in ("all.json", f"{SOURCE}.json"):
+        (tmp_path / "events" / filename).write_text("[{}]", encoding="utf-8")
+    with pytest.raises(ValueError, match="Field required"):
+        validate_snapshot(tmp_path)

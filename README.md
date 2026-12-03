@@ -128,6 +128,32 @@ timestamp while recording the failure in metadata. See the
 [publication contract](docs/data-contract.md#publication) for the output
 format.
 
+## GitHub Actions
+
+**Pull request checks** runs Ruff linting, the Ruff format check, and offline
+Pytest on Python 3.12. **Collect library events** runs on the default branch
+daily at 11:23 UTC. To trigger it manually, open **Actions → Collect library
+events → Run workflow** and select the default branch. Scheduled and manual runs
+share one concurrency group. An active run finishes before another starts.
+GitHub may replace an older pending run when a new one enters the group.
+
+The workflow collects into a temporary runner directory and validates the two
+event arrays and metadata. To run those same steps in the Dev Container:
+
+```sh
+snapshot_dir=$(mktemp -d)
+python -m bayonne_events.collect --data-dir "$snapshot_dir" &&
+  python -m bayonne_events.exporters.validate "$snapshot_dir"
+```
+
+By default the runner discards its temporary output. With explicit approval
+for artifact retention, set the repository Actions variable
+`ENABLE_EVENT_ARTIFACTS` to `true`. Each successful run then retains its
+validated snapshot as a distinct run artifact for up to 30 days. A failed or
+invalid collection leaves existing artifacts and tracked data untouched.
+Check the failed run's logs in Actions for the collection or validation error.
+The workflows use a read-only repository token.
+
 ## Debugging and testing
 
 - Open **Run and Debug** in the container window and select
